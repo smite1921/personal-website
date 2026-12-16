@@ -1,9 +1,12 @@
 import React from "react"
 import { Header, Button, COLOR, FONT } from "@/components/ui"
-import { siteConfig } from "@/config"
+import { getCityLocation } from "@/config/location"
+import { useVisitorCity } from "@/config/useVisitorCity"
 import * as styles from "./Welcome.module.css"
 
 export default function Welcome() {
+  const city = useVisitorCity()
+
   return (
     <div style={{ margin: "auto" }}>
       <div className="s">
@@ -59,7 +62,7 @@ export default function Welcome() {
 
       <div className="cal-l">
         <Header
-          title={siteConfig.city.location}
+          title={getCityLocation(city)}
           color={COLOR.BLUE}
           font={FONT.CAL_MED}
         />
