@@ -3,6 +3,7 @@ import { Nav } from "@/components/layout"
 import { Social } from "@/components/Social"
 import { Header, COLOR, FONT } from "@/components/ui"
 import SFSkyline from "@/features/contact/components/SFSkyline"
+import NYCSkyline from "@/features/contact/components/NYCSkyline"
 import TorontoSkyline from "@/features/contact/components/TorontoSkyline"
 import { getCityLocation } from "@/config/location"
 import { useVisitorCity } from "@/config/useVisitorCity"
@@ -10,7 +11,12 @@ import * as styles from "./Contact.module.css"
 
 export default function Contact() {
   const city = useVisitorCity()
-  const Skyline = city === "toronto" ? TorontoSkyline : SFSkyline
+  const Skyline =
+    city === "toronto"
+      ? TorontoSkyline
+      : city === "new-york"
+        ? NYCSkyline
+        : SFSkyline
 
   return (
     <div id="contact" className={styles.container}>
