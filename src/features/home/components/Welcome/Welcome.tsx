@@ -1,9 +1,32 @@
-import React from "react"
+import React, { useSyncExternalStore } from "react"
 import { Header, Button, COLOR, FONT } from "@/components/ui"
-import { siteConfig } from "@/config"
+import { DEFAULT_CITY, getCityLocation, selectCity } from "@/config/location"
 import * as styles from "./Welcome.module.css"
 
+function subscribeToLocation() {
+  return () => {}
+}
+
+function getCityFromHtml() {
+  const attributes = document.documentElement.dataset
+  return selectCity(
+    attributes.visitorCountry ?? "",
+    attributes.visitorLatitude ?? "",
+    attributes.visitorLongitude ?? "",
+  )
+}
+
+function getServerCity() {
+  return DEFAULT_CITY
+}
+
 export default function Welcome() {
+  const city = useSyncExternalStore(
+    subscribeToLocation,
+    getCityFromHtml,
+    getServerCity,
+  )
+
   return (
     <div style={{ margin: "auto" }}>
       <div className="s">
@@ -59,7 +82,7 @@ export default function Welcome() {
 
       <div className="cal-l">
         <Header
-          title={siteConfig.city.location}
+          title={getCityLocation(city)}
           color={COLOR.BLUE}
           font={FONT.CAL_MED}
         />
