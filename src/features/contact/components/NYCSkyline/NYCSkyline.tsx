@@ -6,7 +6,6 @@ export default function NYCSkyline() {
     <svg
       className={styles.skyline}
       viewBox="0 0 1599 723"
-      preserveAspectRatio="none"
       xmlns="http://www.w3.org/2000/svg"
     >
       <image
@@ -15,9 +14,8 @@ export default function NYCSkyline() {
         y="0"
         width="1599"
         height="723"
-        preserveAspectRatio="none"
       />
-      <g transform="matrix(0.788 0 0 1 30 10)">
+      <g transform="translate(30 10)">
         <rect
           className={styles.box}
           x="115.81"
