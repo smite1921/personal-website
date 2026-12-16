@@ -1,31 +1,11 @@
-import React, { useSyncExternalStore } from "react"
+import React from "react"
 import { Header, Button, COLOR, FONT } from "@/components/ui"
-import { DEFAULT_CITY, getCityLocation, selectCity } from "@/config/location"
+import { getCityLocation } from "@/config/location"
+import { useVisitorCity } from "@/config/useVisitorCity"
 import * as styles from "./Welcome.module.css"
 
-function subscribeToLocation() {
-  return () => {}
-}
-
-function getCityFromHtml() {
-  const attributes = document.documentElement.dataset
-  return selectCity(
-    attributes.visitorCountry ?? "",
-    attributes.visitorLatitude ?? "",
-    attributes.visitorLongitude ?? "",
-  )
-}
-
-function getServerCity() {
-  return DEFAULT_CITY
-}
-
 export default function Welcome() {
-  const city = useSyncExternalStore(
-    subscribeToLocation,
-    getCityFromHtml,
-    getServerCity,
-  )
+  const city = useVisitorCity()
 
   return (
     <div style={{ margin: "auto" }}>
