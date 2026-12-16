@@ -99,252 +99,83 @@ export default function TorontoSkyline() {
           <stop offset="0" stopColor="#b76243" />
           <stop offset="1" stopColor="#903d2a" />
         </linearGradient>
-        <g id="to-west-haze-tower-windows-5">
+        <g id="to-west-haze-tower-windows-5" opacity=".82">
           <rect
             x="0"
             y="0"
             width="20.3"
             height="2.1"
-            fill="url(#to-distant-glass)"
-          />
-        </g>
-        <g id="to-west-small-windows-5">
-          <rect
-            x="0"
-            y="0"
-            width="5.2667"
-            height="3.08"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="7.3667"
-            y="0"
-            width="5.2667"
-            height="3.08"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="14.7333"
-            y="0"
-            width="5.2667"
-            height="3.08"
-            fill="url(#to-distant-glass)"
+            fill="url(#to-copper-glass)"
           />
         </g>
         <g id="to-west-tall-windows-5">
           <rect
             x="0"
             y="0"
-            width="3.52"
-            height="3.1688"
+            width="6.76"
+            height="3.55"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="5.62"
+            x="9.62"
             y="0"
-            width="3.52"
-            height="3.1688"
+            width="6.76"
+            height="3.55"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="11.24"
+            x="19.24"
             y="0"
-            width="3.52"
-            height="3.1688"
+            width="6.76"
+            height="3.55"
             fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="16.86"
-            y="0"
-            width="3.52"
-            height="3.1688"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="22.48"
-            y="0"
-            width="3.52"
-            height="3.1688"
-            fill="url(#to-copper-glass)"
-          />
-        </g>
-        <g id="to-west-recessed-windows-3">
-          <rect
-            x="0"
-            y="0"
-            width="5.175"
-            height="3.0462"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="7.275"
-            y="0"
-            width="5.175"
-            height="3.0462"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="14.55"
-            y="0"
-            width="5.175"
-            height="3.0462"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="21.825"
-            y="0"
-            width="5.175"
-            height="3.0462"
-            fill="url(#to-copper-glass)"
           />
         </g>
         <g id="to-west-roof-office-windows-5">
           <rect
             x="0"
             y="0"
-            width="7.96"
-            height="4.0333"
+            width="14.4"
+            height="4.52"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="10.76"
+            x="18.3"
             y="0"
-            width="7.96"
-            height="4.0333"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="21.52"
-            y="0"
-            width="7.96"
-            height="4.0333"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="32.28"
-            y="0"
-            width="7.96"
-            height="4.0333"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="43.04"
-            y="0"
-            width="7.96"
-            height="4.0333"
-            fill="url(#to-amber-glass)"
-          />
-        </g>
-        <g id="to-tall-copper-slab-windows-4">
-          <rect
-            x="0"
-            y="0"
-            width="3.4"
-            height="2.7"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="5.4"
-            y="0"
-            width="4.6"
-            height="2.7"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="12"
-            y="0"
-            width="4.2"
-            height="2.7"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="18.2"
-            y="0"
-            width="2.4"
-            height="2.7"
+            width="14.4"
+            height="4.52"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="22.6"
+            x="36.6"
             y="0"
-            width="3"
+            width="14.4"
+            height="4.52"
+            fill="url(#to-peach-glass)"
+          />
+        </g>
+        <g id="to-tall-copper-slab-windows-4" opacity=".82">
+          <rect
+            x="0"
+            y="0"
+            width="25.6"
             height="2.7"
-            fill="url(#to-distant-glass)"
-          />
-        </g>
-        <g id="to-bank-row-west-windows-3">
-          <rect
-            x="0"
-            y="0"
-            width="4.675"
-            height="3.2725"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="6.775"
-            y="0"
-            width="4.675"
-            height="3.2725"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="13.55"
-            y="0"
-            width="4.675"
-            height="3.2725"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="20.325"
-            y="0"
-            width="4.675"
-            height="3.2725"
-            fill="url(#to-distant-glass)"
-          />
-        </g>
-        <g id="to-small-block-stadium-windows-5">
-          <rect
-            x="0"
-            y="0"
-            width="3.9333"
-            height="3.6667"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="6.0333"
-            y="0"
-            width="3.9333"
-            height="3.6667"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="12.0667"
-            y="0"
-            width="3.9333"
-            height="3.6667"
-            fill="url(#to-distant-glass)"
           />
         </g>
         <g id="to-arched-crown-windows-8">
           <rect
             x="0"
             y="0"
-            width="6.7"
-            height="4.1"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="8.8"
-            y="0"
-            width="5"
-            height="4.1"
+            width="9.12"
+            height="4.59"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="15.9"
+            x="11.38"
             y="0"
-            width="4.6"
-            height="4.1"
+            width="9.12"
+            height="4.59"
             fill="url(#to-copper-glass)"
           />
         </g>
@@ -352,283 +183,125 @@ export default function TorontoSkyline() {
           <rect
             x="0"
             y="0"
-            width="4.4"
-            height="4.1"
+            width="12.2"
+            height="4.59"
             fill="url(#to-amber-glass)"
           />
-          <rect
-            x="6.5"
-            y="0"
-            width="5.7"
-            height="4.1"
-            fill="url(#to-peach-glass)"
-          />
         </g>
-        <g id="to-short-stadium-office-windows-5">
+        <g id="to-short-stadium-office-windows-5" opacity=".82">
           <rect
             x="0"
             y="0"
-            width="5.36"
-            height="4.0816"
+            width="38"
+            height="4.08"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="8.16"
-            y="0"
-            width="5.36"
-            height="4.0816"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="16.32"
-            y="0"
-            width="5.36"
-            height="4.0816"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="24.48"
-            y="0"
-            width="5.36"
-            height="4.0816"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="32.64"
-            y="0"
-            width="5.36"
-            height="4.0816"
-            fill="url(#to-peach-glass)"
           />
         </g>
         <g id="to-stadium-grid-windows-5">
           <rect
             x="0"
             y="0"
-            width="5.16"
-            height="3.8225"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="7.96"
-            y="0"
-            width="5.16"
-            height="3.8225"
+            width="9.73"
+            height="4.28"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="15.92"
+            x="13.63"
             y="0"
-            width="5.16"
-            height="3.8225"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="23.88"
-            y="0"
-            width="5.16"
-            height="3.8225"
+            width="9.73"
+            height="4.28"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="31.84"
+            x="27.27"
             y="0"
-            width="5.16"
-            height="3.8225"
+            width="9.73"
+            height="4.28"
             fill="url(#to-peach-glass)"
           />
         </g>
-        <g id="to-slim-stadium-office-windows-5">
+        <g id="to-west-of-tower-windows-3" opacity=".82">
           <rect
             x="0"
             y="0"
-            width="3.6"
-            height="3.85"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="5.7"
-            y="0"
-            width="3.6"
-            height="3.85"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="11.4"
-            y="0"
-            width="3.6"
-            height="3.85"
-            fill="url(#to-copper-glass)"
-          />
-        </g>
-        <g id="to-west-of-tower-windows-3">
-          <rect
-            x="0"
-            y="0"
-            width="6.125"
-            height="3.75"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="8.225"
-            y="0"
-            width="6.125"
-            height="3.75"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="16.45"
-            y="0"
-            width="6.125"
+            width="30.8"
             height="3.75"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="24.675"
-            y="0"
-            width="6.125"
-            height="3.75"
-            fill="url(#to-peach-glass)"
           />
         </g>
         <g id="to-open-roof-tower-windows-3">
           <rect
             x="0"
             y="0"
-            width="4.58"
-            height="3.9032"
+            width="8.14"
+            height="4.37"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="6.68"
+            x="11.58"
             y="0"
-            width="4.58"
-            height="3.9032"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="13.36"
-            y="0"
-            width="4.58"
-            height="3.9032"
+            width="8.14"
+            height="4.37"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="20.04"
+            x="23.16"
             y="0"
-            width="4.58"
-            height="3.9032"
+            width="8.14"
+            height="4.37"
             fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="26.72"
-            y="0"
-            width="4.58"
-            height="3.9032"
-            fill="url(#to-amber-glass)"
-          />
-        </g>
-        <g id="to-narrow-frame-windows-3">
-          <rect
-            x="0"
-            y="0"
-            width="3.75"
-            height="3.4517"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="5.85"
-            y="0"
-            width="3.75"
-            height="3.4517"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="11.7"
-            y="0"
-            width="3.75"
-            height="3.4517"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="17.55"
-            y="0"
-            width="3.75"
-            height="3.4517"
-            fill="url(#to-distant-glass)"
           />
         </g>
         <g id="to-west-base-office-windows-5">
           <rect
             x="0"
             y="0"
-            width="6.025"
-            height="4.0333"
+            width="7.9"
+            height="4.52"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="8.125"
+            x="11.25"
             y="0"
-            width="6.025"
-            height="4.0333"
-            fill="url(#to-amber-glass)"
+            width="7.9"
+            height="4.52"
+            fill="url(#to-copper-glass)"
           />
           <rect
-            x="16.25"
+            x="22.5"
             y="0"
-            width="6.025"
-            height="4.0333"
+            width="7.9"
+            height="4.52"
             fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="24.375"
-            y="0"
-            width="6.025"
-            height="4.0333"
-            fill="url(#to-amber-glass)"
           />
         </g>
         <g id="to-west-lantern-windows-10">
           <rect
             x="0"
             y="0"
-            width="6.6"
-            height="5.2"
+            width="8.41"
+            height="5.82"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="9.15"
+            x="12.31"
             y="0"
-            width="3.6"
-            height="5.2"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="15.3"
-            y="0"
-            width="7.3"
-            height="5.2"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="25.15"
-            y="0"
-            width="6.6"
-            height="5.2"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="34.3"
-            y="0"
-            width="3.5"
-            height="5.2"
+            width="8.41"
+            height="5.82"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="40.35"
+            x="24.63"
             y="0"
-            width="5"
-            height="5.2"
+            width="8.41"
+            height="5.82"
+            fill="url(#to-peach-glass)"
+          />
+          <rect
+            x="36.94"
+            y="0"
+            width="8.41"
+            height="5.82"
             fill="url(#to-peach-glass)"
           />
         </g>
@@ -636,29 +309,22 @@ export default function TorontoSkyline() {
           <rect
             x="0"
             y="0"
-            width="7.5"
-            height="5.3"
+            width="8.59"
+            height="5.94"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="9.65"
+            x="12.23"
             y="0"
-            width="5.7"
-            height="5.3"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="17.5"
-            y="0"
-            width="6.5"
-            height="5.3"
+            width="8.59"
+            height="5.94"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="26.15"
+            x="24.46"
             y="0"
-            width="6.9"
-            height="5.3"
+            width="8.59"
+            height="5.94"
             fill="url(#to-peach-glass)"
           />
         </g>
@@ -667,126 +333,54 @@ export default function TorontoSkyline() {
             x="0"
             y="0"
             width="52.7"
-            height="2.55"
+            height="2.86"
             fill="url(#to-unlit-glass)"
-          />
-        </g>
-        <g id="to-east-shadow-tower-windows-5">
-          <rect
-            x="0"
-            y="0"
-            width="4"
-            height="3.1"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="6.5"
-            y="0"
-            width="4.4"
-            height="3.1"
-            fill="url(#to-shaded-terracotta)"
-          />
-          <rect
-            x="13.4"
-            y="0"
-            width="3.7"
-            height="3.1"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="19.6"
-            y="0"
-            width="4.4"
-            height="3.1"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="26.5"
-            y="0"
-            width="4.1"
-            height="3.1"
-            fill="url(#to-shaded-terracotta)"
-          />
-          <rect
-            x="33.1"
-            y="0"
-            width="4"
-            height="3.1"
-            fill="url(#to-distant-glass)"
           />
         </g>
         <g id="to-copper-crown-windows-9">
           <rect
             x="0"
             y="0"
-            width="3.3"
-            height="3.1"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="5.95"
-            y="0"
-            width="5.4"
-            height="3.1"
+            width="8.66"
+            height="3.47"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="14"
+            x="12.32"
             y="0"
-            width="4.5"
-            height="3.1"
+            width="8.66"
+            height="3.47"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="21.15"
+            x="24.64"
             y="0"
-            width="6"
-            height="3.1"
+            width="8.66"
+            height="3.47"
             fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="29.8"
-            y="0"
-            width="3.5"
-            height="3.1"
-            fill="url(#to-copper-glass)"
           />
         </g>
         <g id="to-wedge-crown-windows-6">
           <rect
             x="0"
             y="0"
-            width="3.6"
-            height="3"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="5.45"
-            y="0"
-            width="3.8"
-            height="3"
+            width="6.81"
+            height="3.36"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="11.1"
+            x="9.69"
             y="0"
-            width="3.5"
-            height="3"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="16.45"
-            y="0"
-            width="3.7"
-            height="3"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="22"
-            y="0"
-            width="4.2"
-            height="3"
+            width="6.81"
+            height="3.36"
             fill="url(#to-copper-glass)"
+          />
+          <rect
+            x="19.39"
+            y="0"
+            width="6.81"
+            height="3.36"
+            fill="url(#to-peach-glass)"
           />
         </g>
         <g id="to-wedge-crown-windows-53">
@@ -794,156 +388,79 @@ export default function TorontoSkyline() {
             x="0"
             y="0"
             width="4.5"
-            height="2.6"
+            height="2.91"
             fill="url(#to-copper-glass)"
           />
         </g>
-        <g id="to-horizontal-band-office-windows-6">
+        <g id="to-horizontal-band-office-windows-6" opacity=".82">
           <rect
             x="0"
             y="0"
-            width="7.5"
-            height="3"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="9.25"
-            y="0"
-            width="18.3"
+            width="51.95"
             height="3"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="29.3"
-            y="0"
-            width="14.5"
-            height="3"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="45.55"
-            y="0"
-            width="6.4"
-            height="3"
-            fill="url(#to-unlit-glass)"
           />
         </g>
         <g id="to-pale-roof-windows-4">
           <rect
             x="0"
             y="0"
-            width="5.9"
-            height="4.1"
+            width="10.57"
+            height="4.59"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="8.2"
+            x="14.47"
             y="0"
-            width="7.3"
-            height="4.1"
+            width="10.57"
+            height="4.59"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="17.8"
+            x="28.93"
             y="0"
-            width="7.4"
-            height="4.1"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="27.5"
-            y="0"
-            width="4.1"
-            height="4.1"
-            fill="url(#to-unlit-glass)"
-          />
-          <rect
-            x="33.9"
-            y="0"
-            width="5.6"
-            height="4.1"
+            width="10.57"
+            height="4.59"
             fill="url(#to-peach-glass)"
           />
         </g>
-        <g id="to-cn-east-midrise-windows-5">
+        <g id="to-cn-east-midrise-windows-5" opacity=".82">
           <rect
             x="0"
             y="0"
-            width="3.84"
-            height="3.0462"
+            width="27.6"
+            height="3.05"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="5.94"
-            y="0"
-            width="3.84"
-            height="3.0462"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="11.88"
-            y="0"
-            width="3.84"
-            height="3.0462"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="17.82"
-            y="0"
-            width="3.84"
-            height="3.0462"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="23.76"
-            y="0"
-            width="3.84"
-            height="3.0462"
-            fill="url(#to-peach-glass)"
           />
         </g>
         <g id="to-grid-tower-windows-4">
           <rect
             x="0"
             y="0"
-            width="4.5"
-            height="3.95"
+            width="6.92"
+            height="4.42"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="6.9"
+            x="10.82"
             y="0"
-            width="4.3"
-            height="3.95"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="13.6"
-            y="0"
-            width="4.5"
-            height="3.95"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="20.5"
-            y="0"
-            width="4.9"
-            height="3.95"
+            width="6.92"
+            height="4.42"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="27.8"
+            x="21.65"
             y="0"
-            width="4.6"
-            height="3.95"
+            width="6.92"
+            height="4.42"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="34.8"
+            x="32.47"
             y="0"
-            width="4.6"
-            height="3.95"
-            fill="url(#to-amber-glass)"
+            width="6.92"
+            height="4.42"
+            fill="url(#to-peach-glass)"
           />
         </g>
         <clipPath id="to-curved-wall">
@@ -956,82 +473,40 @@ export default function TorontoSkyline() {
           <rect
             x="0"
             y="0"
-            width="12.3"
-            height="6"
+            width="16.87"
+            height="6.72"
             fill="url(#to-unlit-glass)"
           />
           <rect
-            x="14.1"
+            x="20.77"
             y="0"
-            width="8"
-            height="6"
+            width="16.87"
+            height="6.72"
             fill="url(#to-shaded-terracotta)"
           />
           <rect
-            x="23.9"
+            x="41.53"
             y="0"
-            width="12.4"
-            height="6"
-            fill="url(#to-unlit-glass)"
-          />
-          <rect
-            x="38.1"
-            y="0"
-            width="9.5"
-            height="6"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="49.4"
-            y="0"
-            width="9"
-            height="6"
+            width="16.87"
+            height="6.72"
             fill="url(#to-unlit-glass)"
           />
         </g>
-        <g id="to-front-centre-west-windows-5">
+        <g id="to-front-centre-west-windows-5" opacity=".82">
           <rect
             x="0"
             y="0"
-            width="7.775"
-            height="4.4733"
-            fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="10.575"
-            y="0"
-            width="7.775"
-            height="4.4733"
+            width="39.5"
+            height="4.47"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="21.15"
-            y="0"
-            width="7.775"
-            height="4.4733"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="31.725"
-            y="0"
-            width="7.775"
-            height="4.4733"
-            fill="url(#to-peach-glass)"
           />
         </g>
         <g id="to-narrow-pair-windows-4">
           <rect
             x="0"
             y="0"
-            width="2.6"
-            height="3.7"
-            fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="4.8"
-            y="0"
-            width="3.4"
-            height="3.7"
+            width="8.2"
+            height="4.14"
             fill="url(#to-copper-glass)"
           />
         </g>
@@ -1039,38 +514,24 @@ export default function TorontoSkyline() {
           <rect
             x="0"
             y="0"
-            width="4.3"
-            height="3.8"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="6.5"
-            y="0"
-            width="4.4"
-            height="3.8"
+            width="7.65"
+            height="4.26"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="13.1"
+            x="9.55"
             y="0"
-            width="4.1"
-            height="3.8"
-            fill="url(#to-amber-glass)"
+            width="7.65"
+            height="4.26"
+            fill="url(#to-copper-glass)"
           />
         </g>
         <g id="to-stepped-front-office-windows-7">
           <rect
             x="0"
             y="0"
-            width="2.8"
-            height="4.7"
-            fill="url(#to-unlit-glass)"
-          />
-          <rect
-            x="4.25"
-            y="0"
-            width="3.8"
-            height="4.7"
+            width="8.05"
+            height="5.26"
             fill="url(#to-unlit-glass)"
           />
         </g>
@@ -1078,196 +539,124 @@ export default function TorontoSkyline() {
           <rect
             x="0"
             y="0"
-            width="4.8"
-            height="5.7"
+            width="8.92"
+            height="6.38"
             fill="url(#to-amber-glass)"
           />
           <rect
-            x="7.8"
+            x="12.69"
             y="0"
-            width="7.4"
-            height="5.7"
+            width="8.92"
+            height="6.38"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="18.2"
+            x="25.38"
             y="0"
-            width="5.8"
-            height="5.7"
+            width="8.92"
+            height="6.38"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="27"
-            y="0"
-            width="7.3"
-            height="5.7"
-            fill="url(#to-amber-glass)"
           />
         </g>
         <g id="to-slender-foreground-windows-3">
           <rect
             x="0"
             y="0"
-            width="6.125"
-            height="3.8669"
+            width="8.01"
+            height="4.33"
             fill="url(#to-unlit-glass)"
           />
           <rect
-            x="8.225"
+            x="11.4"
             y="0"
-            width="6.125"
-            height="3.8669"
+            width="8.01"
+            height="4.33"
             fill="url(#to-shaded-terracotta)"
           />
           <rect
-            x="16.45"
+            x="22.79"
             y="0"
-            width="6.125"
-            height="3.8669"
+            width="8.01"
+            height="4.33"
             fill="url(#to-copper-glass)"
-          />
-          <rect
-            x="24.675"
-            y="0"
-            width="6.125"
-            height="3.8669"
-            fill="url(#to-unlit-glass)"
           />
         </g>
         <g id="to-dark-eastern-office-windows-5">
           <rect
             x="0"
             y="0"
-            width="7.3"
-            height="4.9133"
+            width="9.93"
+            height="5.5"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="10.1"
+            x="13.83"
             y="0"
-            width="7.3"
-            height="4.9133"
-            fill="url(#to-amber-glass)"
+            width="9.93"
+            height="5.5"
+            fill="url(#to-copper-glass)"
           />
           <rect
-            x="20.2"
+            x="27.67"
             y="0"
-            width="7.3"
-            height="4.9133"
+            width="9.93"
+            height="5.5"
             fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="30.3"
-            y="0"
-            width="7.3"
-            height="4.9133"
-            fill="url(#to-amber-glass)"
           />
         </g>
         <g id="to-east-lantern-windows-7">
           <rect
             x="0"
             y="0"
-            width="4.1"
-            height="5.25"
+            width="12"
+            height="5.88"
             fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="6.5"
-            y="0"
-            width="5.5"
-            height="5.25"
-            fill="url(#to-peach-glass)"
           />
         </g>
         <g id="to-east-lantern-windows-30">
           <rect
             x="0"
             y="0"
-            width="7.3"
-            height="5.25"
+            width="16.3"
+            height="5.88"
             fill="url(#to-peach-glass)"
-          />
-          <rect
-            x="9.3"
-            y="0"
-            width="7"
-            height="5.25"
-            fill="url(#to-amber-glass)"
           />
         </g>
         <g id="to-outer-east-office-windows-5">
           <rect
             x="0"
             y="0"
-            width="5.4"
-            height="5.2"
+            width="7.44"
+            height="5.82"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="7.8"
+            x="11.34"
             y="0"
-            width="5.3"
-            height="5.2"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="15.5"
-            y="0"
-            width="7"
-            height="5.2"
+            width="7.44"
+            height="5.82"
             fill="url(#to-copper-glass)"
           />
           <rect
-            x="24.9"
+            x="22.68"
             y="0"
-            width="4.7"
-            height="5.2"
+            width="7.44"
+            height="5.82"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="32"
+            x="34.02"
             y="0"
-            width="5.5"
-            height="5.2"
+            width="7.44"
+            height="5.82"
             fill="url(#to-peach-glass)"
           />
           <rect
-            x="39.9"
+            x="45.36"
             y="0"
-            width="5.4"
-            height="5.2"
-            fill="url(#to-amber-glass)"
-          />
-          <rect
-            x="47.7"
-            y="0"
-            width="5.1"
-            height="5.2"
+            width="7.44"
+            height="5.82"
             fill="url(#to-copper-glass)"
-          />
-        </g>
-        <g id="to-far-east-midrise-windows-5">
-          <rect
-            x="0"
-            y="0"
-            width="6.5333"
-            height="3.5265"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="8.6333"
-            y="0"
-            width="6.5333"
-            height="3.5265"
-            fill="url(#to-distant-glass)"
-          />
-          <rect
-            x="17.2667"
-            y="0"
-            width="6.5333"
-            height="3.5265"
-            fill="url(#to-distant-glass)"
           />
         </g>
         <g id="to-west-low-rise-windows-4">
@@ -1571,32 +960,12 @@ export default function TorontoSkyline() {
               />
               <rect x="179" y="585.4" width="21" height="5.7" fill="#ed9d65" />
               <use x="178" y="600" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="606.4" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="612.8" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="619.2" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="625.6" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="632" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="638.4" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="644.8" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="651.2" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="657.6" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="664" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="670.4" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="676.8" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="683.2" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="689.6" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="696" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="702.4" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="708.8" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="715.2" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="721.6" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="728" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="734.4" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="740.8" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="747.2" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="753.6" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="760" href="#to-west-haze-tower-windows-5" />
-              <use x="178" y="766.4" href="#to-west-haze-tower-windows-5" />
+              <use x="178" y="624.69" href="#to-west-haze-tower-windows-5" />
+              <use x="178" y="649.37" href="#to-west-haze-tower-windows-5" />
+              <use x="178" y="674.06" href="#to-west-haze-tower-windows-5" />
+              <use x="178" y="698.74" href="#to-west-haze-tower-windows-5" />
+              <use x="178" y="723.43" href="#to-west-haze-tower-windows-5" />
+              <use x="178" y="748.11" href="#to-west-haze-tower-windows-5" />
               <use x="178" y="772.8" href="#to-west-haze-tower-windows-5" />
             </g>
             <g id="to-west-small">
@@ -1630,21 +999,6 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
                 opacity=".44"
               />
-              <use x="89" y="714.5" href="#to-west-small-windows-5" />
-              <use x="89" y="720.1" href="#to-west-small-windows-5" />
-              <use x="89" y="725.7" href="#to-west-small-windows-5" />
-              <use x="89" y="731.3" href="#to-west-small-windows-5" />
-              <use x="89" y="736.9" href="#to-west-small-windows-5" />
-              <use x="89" y="742.5" href="#to-west-small-windows-5" />
-              <use x="89" y="748.1" href="#to-west-small-windows-5" />
-              <use x="89" y="753.7" href="#to-west-small-windows-5" />
-              <use x="89" y="759.3" href="#to-west-small-windows-5" />
-              <use x="89" y="764.9" href="#to-west-small-windows-5" />
-              <use x="89" y="770.5" href="#to-west-small-windows-5" />
-              <use x="89" y="776.1" href="#to-west-small-windows-5" />
-              <use x="89" y="781.7" href="#to-west-small-windows-5" />
-              <use x="89" y="787.3" href="#to-west-small-windows-5" />
-              <use x="89" y="792.9" href="#to-west-small-windows-5" />
             </g>
             <g id="to-west-tall">
               <title>Tall western office</title>
@@ -1678,31 +1032,17 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="124.6" y="648.7" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="654.4615" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="660.2231" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="665.9846" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="671.7462" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="677.5077" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="683.2692" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="689.0308" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="694.7923" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="700.5538" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="706.3154" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="712.0769" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="717.8385" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="723.6" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="729.3615" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="735.1231" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="740.8846" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="746.6462" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="752.4077" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="758.1692" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="763.9308" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="769.6923" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="775.4538" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="781.2154" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="786.9769" href="#to-west-tall-windows-5" />
-              <use x="124.6" y="792.7385" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="661.79" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="674.89" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="687.98" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="701.08" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="714.17" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="727.27" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="740.36" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="753.46" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="766.55" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="779.64" href="#to-west-tall-windows-5" />
+              <use x="124.6" y="792.74" href="#to-west-tall-windows-5" />
             </g>
             <g id="to-west-recessed">
               <title>Recessed western office</title>
@@ -1721,19 +1061,6 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
                 opacity=".44"
               />
-              <use x="166" y="726.5" href="#to-west-recessed-windows-3" />
-              <use x="166" y="732.0385" href="#to-west-recessed-windows-3" />
-              <use x="166" y="737.5769" href="#to-west-recessed-windows-3" />
-              <use x="166" y="743.1154" href="#to-west-recessed-windows-3" />
-              <use x="166" y="748.6538" href="#to-west-recessed-windows-3" />
-              <use x="166" y="754.1923" href="#to-west-recessed-windows-3" />
-              <use x="166" y="759.7308" href="#to-west-recessed-windows-3" />
-              <use x="166" y="765.2692" href="#to-west-recessed-windows-3" />
-              <use x="166" y="770.8077" href="#to-west-recessed-windows-3" />
-              <use x="166" y="776.3462" href="#to-west-recessed-windows-3" />
-              <use x="166" y="781.8846" href="#to-west-recessed-windows-3" />
-              <use x="166" y="787.4231" href="#to-west-recessed-windows-3" />
-              <use x="166" y="792.9615" href="#to-west-recessed-windows-3" />
             </g>
             <g id="to-west-roof-office">
               <title>Office with rectangular rooftop</title>
@@ -1767,20 +1094,13 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="186" y="688.5" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="695.8333" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="703.1667" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="710.5" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="717.8333" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="725.1667" href="#to-west-roof-office-windows-5" />
+              <use x="186" y="703.17" href="#to-west-roof-office-windows-5" />
+              <use x="186" y="717.83" href="#to-west-roof-office-windows-5" />
               <use x="186" y="732.5" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="739.8333" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="747.1667" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="754.5" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="761.8333" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="769.1667" href="#to-west-roof-office-windows-5" />
+              <use x="186" y="747.17" href="#to-west-roof-office-windows-5" />
+              <use x="186" y="761.83" href="#to-west-roof-office-windows-5" />
               <use x="186" y="776.5" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="783.8333" href="#to-west-roof-office-windows-5" />
-              <use x="186" y="791.1667" href="#to-west-roof-office-windows-5" />
+              <use x="186" y="791.17" href="#to-west-roof-office-windows-5" />
             </g>
             <g id="to-tall-copper-slab">
               <title>Setback copper office</title>
@@ -1807,43 +1127,16 @@ export default function TorontoSkyline() {
                 fill="url(#to-rear-copper)"
               />
               <use x="400" y="565" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="570.7" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="576.4" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="582.1" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="587.8" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="593.5" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="599.2" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="604.9" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="610.6" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="616.3" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="622" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="627.7" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="633.4" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="639.1" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="644.8" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="650.5" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="656.2" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="661.9" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="667.6" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="673.3" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="679" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="684.7" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="690.4" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="696.1" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="701.8" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="707.5" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="713.2" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="718.9" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="724.6" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="730.3" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="736" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="741.7" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="747.4" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="753.1" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="758.8" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="764.5" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="770.2" href="#to-tall-copper-slab-windows-4" />
-              <use x="400" y="775.9" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="584.69" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="604.38" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="624.07" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="643.76" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="663.45" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="683.15" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="702.84" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="722.53" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="742.22" href="#to-tall-copper-slab-windows-4" />
+              <use x="400" y="761.91" href="#to-tall-copper-slab-windows-4" />
               <use x="400" y="781.6" href="#to-tall-copper-slab-windows-4" />
             </g>
             <g id="to-bank-row-west">
@@ -1863,26 +1156,6 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
                 opacity=".44"
               />
-              <use x="379" y="679.5" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="685.45" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="691.4" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="697.35" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="703.3" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="709.25" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="715.2" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="721.15" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="727.1" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="733.05" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="739" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="744.95" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="750.9" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="756.85" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="762.8" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="768.75" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="774.7" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="780.65" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="786.6" href="#to-bank-row-west-windows-3" />
-              <use x="379" y="792.55" href="#to-bank-row-west-windows-3" />
             </g>
             <g id="to-small-block-stadium">
               <title>Small block beside stadium</title>
@@ -1914,96 +1187,6 @@ export default function TorontoSkyline() {
                 height="125"
                 fill="url(#to-side-shadow)"
                 opacity=".44"
-              />
-              <use
-                x="441.5"
-                y="678.5"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="685.1667"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="691.8333"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="698.5"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="705.1667"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="711.8333"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="718.5"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="725.1667"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="731.8333"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="738.5"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="745.1667"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="751.8333"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="758.5"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="765.1667"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="771.8333"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="778.5"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="785.1667"
-                href="#to-small-block-stadium-windows-5"
-              />
-              <use
-                x="441.5"
-                y="791.8333"
-                href="#to-small-block-stadium-windows-5"
               />
             </g>
             <g id="to-arched-crown">
@@ -2056,66 +1239,34 @@ export default function TorontoSkyline() {
                 fill="url(#to-copper)"
               />
               <use x="469.1" y="568" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="575.35" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="582.7" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="590.05" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="597.4" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="604.75" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="612.1" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="619.45" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="626.8" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="634.15" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="641.5" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="648.85" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="656.2" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="663.55" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="670.9" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="583.75" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="599.5" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="615.25" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="631" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="646.75" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="662.5" href="#to-arched-crown-windows-8" />
               <use x="469.1" y="678.25" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="685.6" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="692.95" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="700.3" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="707.65" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="715" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="722.35" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="729.7" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="737.05" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="744.4" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="751.75" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="759.1" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="766.45" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="773.8" href="#to-arched-crown-windows-8" />
-              <use x="469.1" y="781.15" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="694" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="709.75" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="725.5" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="741.25" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="757" href="#to-arched-crown-windows-8" />
+              <use x="469.1" y="772.75" href="#to-arched-crown-windows-8" />
               <use x="469.1" y="788.5" href="#to-arched-crown-windows-8" />
               <use x="496.2" y="568" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="575.35" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="582.7" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="590.05" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="597.4" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="604.75" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="612.1" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="619.45" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="626.8" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="634.15" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="641.5" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="648.85" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="656.2" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="663.55" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="670.9" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="583.75" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="599.5" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="615.25" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="631" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="646.75" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="662.5" href="#to-arched-crown-windows-39" />
               <use x="496.2" y="678.25" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="685.6" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="692.95" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="700.3" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="707.65" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="715" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="722.35" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="729.7" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="737.05" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="744.4" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="751.75" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="759.1" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="766.45" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="773.8" href="#to-arched-crown-windows-39" />
-              <use x="496.2" y="781.15" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="694" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="709.75" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="725.5" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="741.25" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="757" href="#to-arched-crown-windows-39" />
+              <use x="496.2" y="772.75" href="#to-arched-crown-windows-39" />
               <use x="496.2" y="788.5" href="#to-arched-crown-windows-39" />
             </g>
             <g id="to-short-stadium-office">
@@ -2156,92 +1307,32 @@ export default function TorontoSkyline() {
               />
               <use
                 x="532.5"
-                y="664.9211"
+                y="679.76"
                 href="#to-short-stadium-office-windows-5"
               />
               <use
                 x="532.5"
-                y="672.3421"
+                y="702.03"
                 href="#to-short-stadium-office-windows-5"
               />
               <use
                 x="532.5"
-                y="679.7632"
+                y="724.29"
                 href="#to-short-stadium-office-windows-5"
               />
               <use
                 x="532.5"
-                y="687.1842"
+                y="746.55"
                 href="#to-short-stadium-office-windows-5"
               />
               <use
                 x="532.5"
-                y="694.6053"
+                y="768.82"
                 href="#to-short-stadium-office-windows-5"
               />
               <use
                 x="532.5"
-                y="702.0263"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="709.4474"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="716.8684"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="724.2895"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="731.7105"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="739.1316"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="746.5526"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="753.9737"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="761.3947"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="768.8158"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="776.2368"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="783.6579"
-                href="#to-short-stadium-office-windows-5"
-              />
-              <use
-                x="532.5"
-                y="791.0789"
+                y="791.08"
                 href="#to-short-stadium-office-windows-5"
               />
             </g>
@@ -2277,30 +1368,16 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="586" y="617.8" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="624.75" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="631.7" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="638.65" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="645.6" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="652.55" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="659.5" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="666.45" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="673.4" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="680.35" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="687.3" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="694.25" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="701.2" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="708.15" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="715.1" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="722.05" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="729" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="735.95" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="742.9" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="749.85" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="756.8" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="763.75" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="770.7" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="777.65" href="#to-stadium-grid-windows-5" />
-              <use x="586" y="784.6" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="633.6" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="649.39" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="665.19" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="680.98" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="696.78" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="712.57" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="728.37" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="744.16" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="759.96" href="#to-stadium-grid-windows-5" />
+              <use x="586" y="775.75" href="#to-stadium-grid-windows-5" />
               <use x="586" y="791.55" href="#to-stadium-grid-windows-5" />
             </g>
             <g id="to-slim-stadium-office">
@@ -2328,96 +1405,6 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
                 opacity=".44"
               />
-              <use
-                x="646.5"
-                y="672.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="679.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="686.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="693.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="700.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="707.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="714.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="721.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="728.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="735.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="742.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="749.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="756.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="763.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="770.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="777.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="784.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
-              <use
-                x="646.5"
-                y="791.5"
-                href="#to-slim-stadium-office-windows-5"
-              />
             </g>
             <g id="to-west-of-tower">
               <title>Setback office west of the tower</title>
@@ -2437,27 +1424,13 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="666" y="648.5" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="655.3182" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="662.1364" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="668.9545" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="675.7727" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="682.5909" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="689.4091" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="696.2273" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="703.0455" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="709.8636" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="716.6818" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="723.5" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="730.3182" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="737.1364" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="743.9545" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="750.7727" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="757.5909" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="764.4091" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="771.2273" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="778.0455" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="784.8636" href="#to-west-of-tower-windows-3" />
-              <use x="666" y="791.6818" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="668.95" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="689.41" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="709.86" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="730.32" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="750.77" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="771.23" href="#to-west-of-tower-windows-3" />
+              <use x="666" y="791.68" href="#to-west-of-tower-windows-3" />
               <rect
                 x="664"
                 y="634.6"
@@ -2492,148 +1465,20 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="707.6" y="578.5" href="#to-open-roof-tower-windows-3" />
-              <use
-                x="707.6"
-                y="585.5968"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="592.6935"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="599.7903"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="606.8871"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="613.9839"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="621.0806"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="628.1774"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="635.2742"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use x="707.6" y="642.371" href="#to-open-roof-tower-windows-3" />
-              <use
-                x="707.6"
-                y="649.4677"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="656.5645"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="663.6613"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="670.7581"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="677.8548"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="684.9516"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="692.0484"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="699.1452"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="706.2419"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="713.3387"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="720.4355"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="727.5323"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use x="707.6" y="734.629" href="#to-open-roof-tower-windows-3" />
-              <use
-                x="707.6"
-                y="741.7258"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="748.8226"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="755.9194"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="763.0161"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="770.1129"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="777.2097"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="784.3065"
-                href="#to-open-roof-tower-windows-3"
-              />
-              <use
-                x="707.6"
-                y="791.4032"
-                href="#to-open-roof-tower-windows-3"
-              />
+              <use x="707.6" y="593.71" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="608.91" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="624.12" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="639.33" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="654.54" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="669.74" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="684.95" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="700.16" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="715.37" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="730.57" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="745.78" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="760.99" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="776.2" href="#to-open-roof-tower-windows-3" />
+              <use x="707.6" y="791.4" href="#to-open-roof-tower-windows-3" />
               <rect
                 x="709"
                 y="561"
@@ -2666,35 +1511,6 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
                 opacity=".44"
               />
-              <use x="753.5" y="616.5" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="622.7759" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="629.0517" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="635.3276" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="641.6034" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="647.8793" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="654.1552" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="660.431" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="666.7069" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="672.9828" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="679.2586" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="685.5345" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="691.8103" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="698.0862" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="704.3621" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="710.6379" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="716.9138" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="723.1897" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="729.4655" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="735.7414" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="742.0172" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="748.2931" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="754.569" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="760.8448" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="767.1207" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="773.3966" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="779.6724" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="785.9483" href="#to-narrow-frame-windows-3" />
-              <use x="753.5" y="792.2241" href="#to-narrow-frame-windows-3" />
               <rect
                 x="753"
                 y="601.5"
@@ -2736,17 +1552,12 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="748" y="710.5" href="#to-west-base-office-windows-5" />
-              <use x="748" y="717.8333" href="#to-west-base-office-windows-5" />
-              <use x="748" y="725.1667" href="#to-west-base-office-windows-5" />
-              <use x="748" y="732.5" href="#to-west-base-office-windows-5" />
-              <use x="748" y="739.8333" href="#to-west-base-office-windows-5" />
-              <use x="748" y="747.1667" href="#to-west-base-office-windows-5" />
-              <use x="748" y="754.5" href="#to-west-base-office-windows-5" />
-              <use x="748" y="761.8333" href="#to-west-base-office-windows-5" />
-              <use x="748" y="769.1667" href="#to-west-base-office-windows-5" />
-              <use x="748" y="776.5" href="#to-west-base-office-windows-5" />
-              <use x="748" y="783.8333" href="#to-west-base-office-windows-5" />
-              <use x="748" y="791.1667" href="#to-west-base-office-windows-5" />
+              <use x="748" y="723.94" href="#to-west-base-office-windows-5" />
+              <use x="748" y="737.39" href="#to-west-base-office-windows-5" />
+              <use x="748" y="750.83" href="#to-west-base-office-windows-5" />
+              <use x="748" y="764.28" href="#to-west-base-office-windows-5" />
+              <use x="748" y="777.72" href="#to-west-base-office-windows-5" />
+              <use x="748" y="791.17" href="#to-west-base-office-windows-5" />
             </g>
             <g id="to-west-lantern">
               <title>Western tower with lantern roof</title>
@@ -2809,24 +1620,14 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
               />
               <use x="246.4" y="592" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="601.2" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="610.4" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="619.6" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="628.8" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="638" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="647.2" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="656.4" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="665.6" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="674.8" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="684" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="693.2" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="702.4" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="711.6" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="720.8" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="730" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="739.2" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="748.4" href="#to-west-lantern-windows-10" />
-              <use x="246.4" y="757.6" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="611.42" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="630.84" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="650.27" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="669.69" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="689.11" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="708.53" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="727.96" href="#to-west-lantern-windows-10" />
+              <use x="246.4" y="747.38" href="#to-west-lantern-windows-10" />
               <use x="246.4" y="766.8" href="#to-west-lantern-windows-10" />
               <rect x="275" y="588" width="2" height="186" fill="#793c2a" />
               <rect
@@ -2932,21 +1733,7 @@ export default function TorontoSkyline() {
                 fill="url(#to-copper-glass)"
               />
               <rect
-                x="344"
-                y="646.3"
-                width="8"
-                height="2.9"
-                fill="url(#to-copper-glass)"
-              />
-              <rect
                 x="357"
-                y="646.3"
-                width="8"
-                height="2.9"
-                fill="url(#to-copper-glass)"
-              />
-              <rect
-                x="370"
                 y="646.3"
                 width="8"
                 height="2.9"
@@ -2966,17 +1753,7 @@ export default function TorontoSkyline() {
               />
               <use
                 x="333.4"
-                y="675.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
                 y="683.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
-                y="691.3"
                 href="#to-stacked-west-office-windows-12"
               />
               <use
@@ -2986,17 +1763,7 @@ export default function TorontoSkyline() {
               />
               <use
                 x="333.4"
-                y="707.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
                 y="715.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
-                y="723.3"
                 href="#to-stacked-west-office-windows-12"
               />
               <use
@@ -3006,27 +1773,12 @@ export default function TorontoSkyline() {
               />
               <use
                 x="333.4"
-                y="739.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
                 y="747.3"
                 href="#to-stacked-west-office-windows-12"
               />
               <use
                 x="333.4"
-                y="755.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
                 y="763.3"
-                href="#to-stacked-west-office-windows-12"
-              />
-              <use
-                x="333.4"
-                y="771.3"
                 href="#to-stacked-west-office-windows-12"
               />
               <use
@@ -3102,67 +1854,33 @@ export default function TorontoSkyline() {
               <circle cx="1203.7" cy="444.3" r="2.45" fill="#bb5737" />
               <circle cx="1203.7" cy="444.3" r="1.1" fill="#ffd196" />
               <use x="1155.3" y="451.2" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="456.55" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="461.9" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="467.25" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="472.6" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="477.95" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="483.3" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="488.65" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="494" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="499.35" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="504.7" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="510.05" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="515.4" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="520.75" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="526.1" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="531.45" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="536.8" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="542.15" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="547.5" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="552.85" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="558.2" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="563.55" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="568.9" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="574.25" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="579.6" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="584.95" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="590.3" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="595.65" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="601" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="606.35" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="611.7" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="463.05" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="474.89" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="486.74" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="498.59" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="510.43" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="522.28" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="534.12" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="545.97" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="557.82" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="569.66" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="581.51" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="593.36" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="605.2" href="#to-three-aerials-windows-13" />
               <use x="1155.3" y="617.05" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="622.4" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="627.75" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="633.1" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="638.45" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="643.8" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="649.15" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="654.5" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="659.85" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="665.2" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="670.55" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="675.9" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="681.25" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="686.6" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="691.95" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="697.3" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="702.65" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="708" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="713.35" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="718.7" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="724.05" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="729.4" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="734.75" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="740.1" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="745.45" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="750.8" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="756.15" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="761.5" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="766.85" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="772.2" href="#to-three-aerials-windows-13" />
-              <use x="1155.3" y="777.55" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="628.9" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="640.74" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="652.59" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="664.44" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="676.28" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="688.13" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="699.98" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="711.82" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="723.67" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="735.51" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="747.36" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="759.21" href="#to-three-aerials-windows-13" />
+              <use x="1155.3" y="771.05" href="#to-three-aerials-windows-13" />
               <use x="1155.3" y="782.9" href="#to-three-aerials-windows-13" />
               <path
                 d="M1156.2 451.2L1181.9 504.2L1206.8 451.2"
@@ -3171,14 +1889,7 @@ export default function TorontoSkyline() {
                 strokeWidth="1.18"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-              />
-              <path
-                d="M1156.2 504.2L1181.9 451.2L1206.8 504.2"
-                fill="none"
-                stroke="#e99560"
-                strokeWidth="1.05"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                strokeOpacity=".65"
               />
               <path
                 d="M1156.2 506.2L1181.9 559.2L1206.8 506.2"
@@ -3187,14 +1898,7 @@ export default function TorontoSkyline() {
                 strokeWidth="1.18"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-              />
-              <path
-                d="M1156.2 559.2L1181.9 506.2L1206.8 559.2"
-                fill="none"
-                stroke="#e99560"
-                strokeWidth="1.05"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                strokeOpacity=".65"
               />
               <path
                 d="M1156.2 561.2L1181.9 614.2L1206.8 561.2"
@@ -3203,14 +1907,7 @@ export default function TorontoSkyline() {
                 strokeWidth="1.18"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-              />
-              <path
-                d="M1156.2 614.2L1181.9 561.2L1206.8 614.2"
-                fill="none"
-                stroke="#e99560"
-                strokeWidth="1.05"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                strokeOpacity=".65"
               />
               <path
                 d="M1156.2 616.2L1181.9 669.2L1206.8 616.2"
@@ -3219,14 +1916,7 @@ export default function TorontoSkyline() {
                 strokeWidth="1.18"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-              />
-              <path
-                d="M1156.2 669.2L1181.9 616.2L1206.8 669.2"
-                fill="none"
-                stroke="#e99560"
-                strokeWidth="1.05"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                strokeOpacity=".65"
               />
               <path
                 d="M1156.2 671.2L1181.9 724.2L1206.8 671.2"
@@ -3235,14 +1925,7 @@ export default function TorontoSkyline() {
                 strokeWidth="1.18"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-              />
-              <path
-                d="M1156.2 724.2L1181.9 671.2L1206.8 724.2"
-                fill="none"
-                stroke="#e99560"
-                strokeWidth="1.05"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                strokeOpacity=".65"
               />
               <rect
                 x="1152.6"
@@ -3283,46 +1966,6 @@ export default function TorontoSkyline() {
                 height="14.6"
                 fill="url(#to-dark-brick)"
               />
-              <use x="1225" y="525.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="532.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="539" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="545.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="552.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="559.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="566.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="573" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="579.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="586.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="593.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="600.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="607" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="613.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="620.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="627.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="634.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="641" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="647.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="654.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="661.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="668.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="675" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="681.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="688.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="695.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="702.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="709" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="715.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="722.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="729.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="736.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="743" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="749.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="756.6" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="763.4" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="770.2" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="777" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="783.8" href="#to-east-shadow-tower-windows-5" />
-              <use x="1225" y="790.6" href="#to-east-shadow-tower-windows-5" />
             </g>
             <g id="to-copper-crown">
               <title>Tiered copper-crown skyscraper</title>
@@ -3384,44 +2027,22 @@ export default function TorontoSkyline() {
                 fill="url(#to-pale-stone)"
               />
               <use x="1289.2" y="534" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="540.55" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="547.1" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="553.65" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="560.2" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="566.75" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="573.3" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="579.85" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="586.4" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="592.95" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="599.5" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="606.05" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="612.6" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="619.15" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="625.7" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="632.25" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="638.8" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="645.35" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="651.9" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="658.45" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="665" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="671.55" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="678.1" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="684.65" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="691.2" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="697.75" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="704.3" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="710.85" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="717.4" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="723.95" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="730.5" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="737.05" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="743.6" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="750.15" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="756.7" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="763.25" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="769.8" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="776.35" href="#to-copper-crown-windows-9" />
-              <use x="1289.2" y="782.9" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="549.03" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="564.05" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="579.08" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="594.11" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="609.13" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="624.16" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="639.19" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="654.21" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="669.24" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="684.26" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="699.29" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="714.32" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="729.34" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="744.37" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="759.4" href="#to-copper-crown-windows-9" />
+              <use x="1289.2" y="774.42" href="#to-copper-crown-windows-9" />
               <use x="1289.2" y="789.45" href="#to-copper-crown-windows-9" />
               <rect
                 x="1294.2"
@@ -3478,97 +2099,47 @@ export default function TorontoSkyline() {
                 fill="url(#to-pale-stone)"
               />
               <use x="1068.6" y="517.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="523.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="529.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="535.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="541.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="546.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="552.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="558.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="564.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="570.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="575.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="581.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="587.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="593.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="599.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="604.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="610.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="616.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="622.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="628.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="633.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="639.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="645.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="651.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="657.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="662.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="668.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="674.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="680.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="686.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="691.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="697.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="703.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="709.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="715.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="720.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="726.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="732.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="738.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="744.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="749.9" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="755.7" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="761.5" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="767.3" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="773.1" href="#to-wedge-crown-windows-6" />
-              <use x="1068.6" y="778.9" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="530.6" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="543.31" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="556.01" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="568.72" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="581.42" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="594.13" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="606.83" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="619.54" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="632.24" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="644.95" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="657.65" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="670.36" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="683.06" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="695.77" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="708.47" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="721.18" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="733.88" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="746.59" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="759.29" href="#to-wedge-crown-windows-6" />
+              <use x="1068.6" y="772" href="#to-wedge-crown-windows-6" />
               <use x="1068.6" y="784.7" href="#to-wedge-crown-windows-6" />
               <use x="1056.5" y="516.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="522.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="528.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="534.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="540.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="546.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="552.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="558.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="564.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="529.8" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="543.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="556.8" href="#to-wedge-crown-windows-53" />
               <use x="1056.5" y="570.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="576.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="582.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="588.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="594.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="600.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="606.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="612.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="618.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="583.8" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="597.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="610.8" href="#to-wedge-crown-windows-53" />
               <use x="1056.5" y="624.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="630.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="636.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="642.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="648.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="654.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="660.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="666.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="672.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="637.8" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="651.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="664.8" href="#to-wedge-crown-windows-53" />
               <use x="1056.5" y="678.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="684.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="690.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="696.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="702.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="708.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="714.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="720.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="726.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="691.8" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="705.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="718.8" href="#to-wedge-crown-windows-53" />
               <use x="1056.5" y="732.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="738.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="744.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="750.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="756.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="762.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="768.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="774.3" href="#to-wedge-crown-windows-53" />
-              <use x="1056.5" y="780.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="745.8" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="759.3" href="#to-wedge-crown-windows-53" />
+              <use x="1056.5" y="772.8" href="#to-wedge-crown-windows-53" />
               <use x="1056.5" y="786.3" href="#to-wedge-crown-windows-53" />
             </g>
             <g id="to-horizontal-band-office">
@@ -3595,20 +2166,6 @@ export default function TorontoSkyline() {
                 height="14.7"
                 fill="url(#to-dark-brick)"
               />
-              <rect
-                x="962"
-                y="525"
-                width="7.8"
-                height="9.2"
-                fill="url(#to-copper)"
-              />
-              <rect
-                x="972"
-                y="523.8"
-                width="10"
-                height="10.8"
-                fill="url(#to-copper)"
-              />
               <use
                 x="954"
                 y="541.2"
@@ -3616,162 +2173,47 @@ export default function TorontoSkyline() {
               />
               <use
                 x="954"
-                y="548.75"
+                y="566.12"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="556.3"
+                y="591.03"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="563.85"
+                y="615.95"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="571.4"
+                y="640.86"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="578.95"
+                y="665.78"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="586.5"
+                y="690.69"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="594.05"
+                y="715.61"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="601.6"
+                y="740.52"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
                 x="954"
-                y="609.15"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="616.7"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="624.25"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="631.8"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="639.35"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="646.9"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="654.45"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="662"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="669.55"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="677.1"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="684.65"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="692.2"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="699.75"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="707.3"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="714.85"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="722.4"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="729.95"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="737.5"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="745.05"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="752.6"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="760.15"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="767.7"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="775.25"
-                href="#to-horizontal-band-office-windows-6"
-              />
-              <use
-                x="954"
-                y="782.8"
+                y="765.44"
                 href="#to-horizontal-band-office-windows-6"
               />
               <use
@@ -3802,28 +2244,17 @@ export default function TorontoSkyline() {
                 fill="url(#to-pale-stone)"
               />
               <use x="911.1" y="590.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="599.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="607.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="616.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="624.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="633.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="641.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="650.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="658.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="667.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="675.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="684.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="692.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="701.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="709.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="718.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="726.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="735.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="743.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="752.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="760.7" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="769.2" href="#to-pale-roof-windows-4" />
-              <use x="911.1" y="777.7" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="606.99" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="623.28" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="639.58" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="655.87" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="672.16" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="688.45" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="704.74" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="721.03" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="737.33" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="753.62" href="#to-pale-roof-windows-4" />
+              <use x="911.1" y="769.91" href="#to-pale-roof-windows-4" />
               <use x="911.1" y="786.2" href="#to-pale-roof-windows-4" />
             </g>
             <g id="to-cn-east-midrise">
@@ -3858,127 +2289,14 @@ export default function TorontoSkyline() {
                 opacity=".44"
               />
               <use x="866.4" y="654.5" href="#to-cn-east-midrise-windows-5" />
-              <use
-                x="866.4"
-                y="660.0385"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="665.5769"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="671.1154"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="676.6538"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="682.1923"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="687.7308"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="693.2692"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="698.8077"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="704.3462"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="709.8846"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="715.4231"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="720.9615"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use x="866.4" y="726.5" href="#to-cn-east-midrise-windows-5" />
-              <use
-                x="866.4"
-                y="732.0385"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="737.5769"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="743.1154"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="748.6538"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="754.1923"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="759.7308"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="765.2692"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="770.8077"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="776.3462"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="781.8846"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="787.4231"
-                href="#to-cn-east-midrise-windows-5"
-              />
-              <use
-                x="866.4"
-                y="792.9615"
-                href="#to-cn-east-midrise-windows-5"
-              />
+              <use x="866.4" y="671.81" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="689.12" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="706.42" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="723.73" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="741.04" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="758.35" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="775.65" href="#to-cn-east-midrise-windows-5" />
+              <use x="866.4" y="792.96" href="#to-cn-east-midrise-windows-5" />
             </g>
             <g id="to-grid-tower">
               <title>Grid-windowed office west of the curved tower</title>
@@ -4005,32 +2323,17 @@ export default function TorontoSkyline() {
                 fill="url(#to-dark-brick)"
               />
               <use x="1115.3" y="590.3" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="597.65" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="605" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="612.35" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="619.7" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="627.05" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="634.4" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="641.75" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="649.1" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="606.84" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="623.38" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="639.91" href="#to-grid-tower-windows-4" />
               <use x="1115.3" y="656.45" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="663.8" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="671.15" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="678.5" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="685.85" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="693.2" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="700.55" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="707.9" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="715.25" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="672.99" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="689.52" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="706.06" href="#to-grid-tower-windows-4" />
               <use x="1115.3" y="722.6" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="729.95" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="737.3" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="744.65" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="752" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="759.35" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="766.7" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="774.05" href="#to-grid-tower-windows-4" />
-              <use x="1115.3" y="781.4" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="739.14" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="755.67" href="#to-grid-tower-windows-4" />
+              <use x="1115.3" y="772.21" href="#to-grid-tower-windows-4" />
               <use x="1115.3" y="788.75" href="#to-grid-tower-windows-4" />
             </g>
             <g id="to-curved-glass-tower">
@@ -4048,323 +2351,85 @@ export default function TorontoSkyline() {
                   x="1180.1"
                   y="590.8"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="593.6"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="599.42"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="602.22"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="608.04"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-peach-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="610.84"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="616.66"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="619.46"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="625.28"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="628.08"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="633.9"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="636.7"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="642.52"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-peach-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="645.32"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="651.14"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="653.94"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="659.76"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="662.56"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="668.38"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="671.18"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="677"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-peach-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="679.8"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="685.62"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="688.42"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="694.24"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="697.04"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="702.86"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="705.66"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="711.48"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-peach-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="714.28"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="720.1"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="722.9"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="728.72"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="731.52"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="737.34"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="740.14"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="745.96"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-peach-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="748.76"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="754.58"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="757.38"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="763.2"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="766"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
-                />
-                <rect
-                  x="1180.1"
-                  y="771.82"
-                  width="68.7"
-                  height="2.7"
-                  fill="url(#to-amber-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="774.62"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
                 <rect
                   x="1180.1"
                   y="780.44"
                   width="68.7"
-                  height="2.7"
+                  height="3.3"
                   fill="url(#to-peach-glass)"
-                />
-                <rect
-                  x="1180.1"
-                  y="783.24"
-                  width="68.7"
-                  height="1.15"
-                  fill="#a25337"
                 />
               </g>
               <rect
@@ -4423,22 +2488,12 @@ export default function TorontoSkyline() {
               <use x="974.1" y="635" href="#to-peach-banded-office-windows-6" />
               <use
                 x="974.1"
-                y="649.55"
+                y="659.25"
                 href="#to-peach-banded-office-windows-6"
               />
               <use
                 x="974.1"
-                y="664.1"
-                href="#to-peach-banded-office-windows-6"
-              />
-              <use
-                x="974.1"
-                y="678.65"
-                href="#to-peach-banded-office-windows-6"
-              />
-              <use
-                x="974.1"
-                y="693.2"
+                y="683.5"
                 href="#to-peach-banded-office-windows-6"
               />
               <use
@@ -4446,24 +2501,10 @@ export default function TorontoSkyline() {
                 y="707.75"
                 href="#to-peach-banded-office-windows-6"
               />
+              <use x="974.1" y="732" href="#to-peach-banded-office-windows-6" />
               <use
                 x="974.1"
-                y="722.3"
-                href="#to-peach-banded-office-windows-6"
-              />
-              <use
-                x="974.1"
-                y="736.85"
-                href="#to-peach-banded-office-windows-6"
-              />
-              <use
-                x="974.1"
-                y="751.4"
-                href="#to-peach-banded-office-windows-6"
-              />
-              <use
-                x="974.1"
-                y="765.95"
+                y="756.25"
                 href="#to-peach-banded-office-windows-6"
               />
               <use
@@ -4513,56 +2554,27 @@ export default function TorontoSkyline() {
               <use x="939.5" y="676.5" href="#to-front-centre-west-windows-5" />
               <use
                 x="939.5"
-                y="684.6333"
+                y="699.27"
                 href="#to-front-centre-west-windows-5"
               />
               <use
                 x="939.5"
-                y="692.7667"
-                href="#to-front-centre-west-windows-5"
-              />
-              <use x="939.5" y="700.9" href="#to-front-centre-west-windows-5" />
-              <use
-                x="939.5"
-                y="709.0333"
+                y="722.05"
                 href="#to-front-centre-west-windows-5"
               />
               <use
                 x="939.5"
-                y="717.1667"
-                href="#to-front-centre-west-windows-5"
-              />
-              <use x="939.5" y="725.3" href="#to-front-centre-west-windows-5" />
-              <use
-                x="939.5"
-                y="733.4333"
+                y="744.82"
                 href="#to-front-centre-west-windows-5"
               />
               <use
                 x="939.5"
-                y="741.5667"
-                href="#to-front-centre-west-windows-5"
-              />
-              <use x="939.5" y="749.7" href="#to-front-centre-west-windows-5" />
-              <use
-                x="939.5"
-                y="757.8333"
+                y="767.59"
                 href="#to-front-centre-west-windows-5"
               />
               <use
                 x="939.5"
-                y="765.9667"
-                href="#to-front-centre-west-windows-5"
-              />
-              <use x="939.5" y="774.1" href="#to-front-centre-west-windows-5" />
-              <use
-                x="939.5"
-                y="782.2333"
-                href="#to-front-centre-west-windows-5"
-              />
-              <use
-                x="939.5"
-                y="790.3667"
+                y="790.37"
                 href="#to-front-centre-west-windows-5"
               />
             </g>
@@ -4591,44 +2603,24 @@ export default function TorontoSkyline() {
                 fill="url(#to-dark-brick)"
               />
               <use x="1045.3" y="666" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="672.6" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="679.2" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="685.8" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="692.4" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="699" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="705.6" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="712.2" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="718.8" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="725.4" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="732" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="738.6" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="745.2" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="751.8" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="758.4" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="765" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="771.6" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="778.2" href="#to-narrow-pair-windows-4" />
-              <use x="1045.3" y="784.8" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="679.93" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="693.87" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="707.8" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="721.73" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="735.67" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="749.6" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="763.53" href="#to-narrow-pair-windows-4" />
+              <use x="1045.3" y="777.47" href="#to-narrow-pair-windows-4" />
               <use x="1045.3" y="791.4" href="#to-narrow-pair-windows-4" />
               <use x="1068.1" y="663.6" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="670.15" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="676.7" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="683.25" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="689.8" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="696.35" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="702.9" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="709.45" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="716" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="722.55" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="729.1" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="735.65" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="742.2" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="748.75" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="755.3" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="761.85" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="768.4" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="774.95" href="#to-narrow-pair-windows-24" />
-              <use x="1068.1" y="781.5" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="677.43" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="691.26" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="705.08" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="718.91" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="732.74" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="746.57" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="760.39" href="#to-narrow-pair-windows-24" />
+              <use x="1068.1" y="774.22" href="#to-narrow-pair-windows-24" />
               <use x="1068.1" y="788.05" href="#to-narrow-pair-windows-24" />
             </g>
             <g id="to-stepped-front-office">
@@ -4683,42 +2675,22 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1099.1"
-                y="710.25"
+                y="717.65"
                 href="#to-stepped-front-office-windows-7"
               />
               <use
                 x="1099.1"
-                y="719.5"
+                y="734.3"
                 href="#to-stepped-front-office-windows-7"
               />
               <use
                 x="1099.1"
-                y="728.75"
+                y="750.95"
                 href="#to-stepped-front-office-windows-7"
               />
               <use
                 x="1099.1"
-                y="738"
-                href="#to-stepped-front-office-windows-7"
-              />
-              <use
-                x="1099.1"
-                y="747.25"
-                href="#to-stepped-front-office-windows-7"
-              />
-              <use
-                x="1099.1"
-                y="756.5"
-                href="#to-stepped-front-office-windows-7"
-              />
-              <use
-                x="1099.1"
-                y="765.75"
-                href="#to-stepped-front-office-windows-7"
-              />
-              <use
-                x="1099.1"
-                y="775"
+                y="767.6"
                 href="#to-stepped-front-office-windows-7"
               />
               <use
@@ -4733,42 +2705,22 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1113.5"
-                y="711.2"
+                y="719.36"
                 href="#to-stepped-front-office-windows-17"
               />
               <use
                 x="1113.5"
-                y="721.4"
+                y="737.72"
                 href="#to-stepped-front-office-windows-17"
               />
               <use
                 x="1113.5"
-                y="731.6"
+                y="756.08"
                 href="#to-stepped-front-office-windows-17"
               />
               <use
                 x="1113.5"
-                y="741.8"
-                href="#to-stepped-front-office-windows-17"
-              />
-              <use
-                x="1113.5"
-                y="752"
-                href="#to-stepped-front-office-windows-17"
-              />
-              <use
-                x="1113.5"
-                y="762.2"
-                href="#to-stepped-front-office-windows-17"
-              />
-              <use
-                x="1113.5"
-                y="772.4"
-                href="#to-stepped-front-office-windows-17"
-              />
-              <use
-                x="1113.5"
-                y="782.6"
+                y="774.44"
                 href="#to-stepped-front-office-windows-17"
               />
               <use
@@ -4801,62 +2753,32 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1262.4"
-                y="714.1308"
+                y="721.16"
                 href="#to-slender-foreground-windows-3"
               />
               <use
                 x="1262.4"
-                y="721.1615"
+                y="735.22"
                 href="#to-slender-foreground-windows-3"
               />
               <use
                 x="1262.4"
-                y="728.1923"
+                y="749.28"
                 href="#to-slender-foreground-windows-3"
               />
               <use
                 x="1262.4"
-                y="735.2231"
+                y="763.35"
                 href="#to-slender-foreground-windows-3"
               />
               <use
                 x="1262.4"
-                y="742.2538"
+                y="777.41"
                 href="#to-slender-foreground-windows-3"
               />
               <use
                 x="1262.4"
-                y="749.2846"
-                href="#to-slender-foreground-windows-3"
-              />
-              <use
-                x="1262.4"
-                y="756.3154"
-                href="#to-slender-foreground-windows-3"
-              />
-              <use
-                x="1262.4"
-                y="763.3462"
-                href="#to-slender-foreground-windows-3"
-              />
-              <use
-                x="1262.4"
-                y="770.3769"
-                href="#to-slender-foreground-windows-3"
-              />
-              <use
-                x="1262.4"
-                y="777.4077"
-                href="#to-slender-foreground-windows-3"
-              />
-              <use
-                x="1262.4"
-                y="784.4385"
-                href="#to-slender-foreground-windows-3"
-              />
-              <use
-                x="1262.4"
-                y="791.4692"
+                y="791.47"
                 href="#to-slender-foreground-windows-3"
               />
               <rect
@@ -4905,27 +2827,12 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1311.9"
-                y="673.4333"
+                y="682.37"
                 href="#to-dark-eastern-office-windows-5"
               />
               <use
                 x="1311.9"
-                y="682.3667"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="691.3"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="700.2333"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="709.1667"
+                y="700.23"
                 href="#to-dark-eastern-office-windows-5"
               />
               <use
@@ -4935,27 +2842,12 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1311.9"
-                y="727.0333"
+                y="735.97"
                 href="#to-dark-eastern-office-windows-5"
               />
               <use
                 x="1311.9"
-                y="735.9667"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="744.9"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="753.8333"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="762.7667"
+                y="753.83"
                 href="#to-dark-eastern-office-windows-5"
               />
               <use
@@ -4965,12 +2857,7 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1311.9"
-                y="780.6333"
-                href="#to-dark-eastern-office-windows-5"
-              />
-              <use
-                x="1311.9"
-                y="789.5667"
+                y="789.57"
                 href="#to-dark-eastern-office-windows-5"
               />
             </g>
@@ -5014,50 +2901,28 @@ export default function TorontoSkyline() {
                 fill="url(#to-side-shadow)"
               />
               <use x="1367.8" y="606.1" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="614.25" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="622.4" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="630.55" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="638.7" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="646.85" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="655" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="663.15" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="671.3" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="679.45" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="687.6" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="695.75" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="703.9" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="712.05" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="720.2" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="728.35" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="736.5" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="744.65" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="752.8" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="760.95" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="769.1" href="#to-east-lantern-windows-7" />
-              <use x="1367.8" y="777.25" href="#to-east-lantern-windows-7" />
               <use x="1367.8" y="785.4" href="#to-east-lantern-windows-7" />
               <use x="1393.4" y="606.1" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="614.25" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="622.4" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="630.55" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="638.7" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="646.85" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="655" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="663.15" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="671.3" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="679.45" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="687.6" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="695.75" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="703.9" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="712.05" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="720.2" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="728.35" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="736.5" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="744.65" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="752.8" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="760.95" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="769.1" href="#to-east-lantern-windows-30" />
-              <use x="1393.4" y="777.25" href="#to-east-lantern-windows-30" />
               <use x="1393.4" y="785.4" href="#to-east-lantern-windows-30" />
             </g>
             <g id="to-outer-east-office">
@@ -5098,60 +2963,37 @@ export default function TorontoSkyline() {
               />
               <use
                 x="1434.2"
-                y="663.6"
+                y="671.65"
                 href="#to-outer-east-office-windows-5"
               />
               <use
                 x="1434.2"
-                y="672.8"
-                href="#to-outer-east-office-windows-5"
-              />
-              <use x="1434.2" y="682" href="#to-outer-east-office-windows-5" />
-              <use
-                x="1434.2"
-                y="691.2"
+                y="688.9"
                 href="#to-outer-east-office-windows-5"
               />
               <use
                 x="1434.2"
-                y="700.4"
+                y="706.15"
                 href="#to-outer-east-office-windows-5"
               />
               <use
                 x="1434.2"
-                y="709.6"
+                y="723.4"
                 href="#to-outer-east-office-windows-5"
               />
               <use
                 x="1434.2"
-                y="718.8"
-                href="#to-outer-east-office-windows-5"
-              />
-              <use x="1434.2" y="728" href="#to-outer-east-office-windows-5" />
-              <use
-                x="1434.2"
-                y="737.2"
+                y="740.65"
                 href="#to-outer-east-office-windows-5"
               />
               <use
                 x="1434.2"
-                y="746.4"
+                y="757.9"
                 href="#to-outer-east-office-windows-5"
               />
               <use
                 x="1434.2"
-                y="755.6"
-                href="#to-outer-east-office-windows-5"
-              />
-              <use
-                x="1434.2"
-                y="764.8"
-                href="#to-outer-east-office-windows-5"
-              />
-              <use x="1434.2" y="774" href="#to-outer-east-office-windows-5" />
-              <use
-                x="1434.2"
-                y="783.2"
+                y="775.15"
                 href="#to-outer-east-office-windows-5"
               />
               <use
@@ -5204,87 +3046,6 @@ export default function TorontoSkyline() {
                 height="114"
                 fill="url(#to-side-shadow)"
                 opacity=".44"
-              />
-              <use x="1516.8" y="689.5" href="#to-far-east-midrise-windows-5" />
-              <use
-                x="1516.8"
-                y="695.9118"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="702.3235"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="708.7353"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="715.1471"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="721.5588"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="727.9706"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="734.3824"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="740.7941"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="747.2059"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="753.6176"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="760.0294"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="766.4412"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="772.8529"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="779.2647"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="785.6765"
-                href="#to-far-east-midrise-windows-5"
-              />
-              <use
-                x="1516.8"
-                y="792.0882"
-                href="#to-far-east-midrise-windows-5"
               />
             </g>
             <g id="to-west-low-rise">
