@@ -2,11 +2,21 @@ import React from "react"
 import { Nav } from "@/components/layout"
 import { Social } from "@/components/Social"
 import { Header, COLOR, FONT } from "@/components/ui"
-import { siteConfig } from "@/config"
+import SFSkyline from "@/features/contact/components/SFSkyline"
+import NYCSkyline from "@/features/contact/components/NYCSkyline"
+import TorontoSkyline from "@/features/contact/components/TorontoSkyline"
+import { getCityLocation } from "@/config/location"
+import { useVisitorCity } from "@/config/useVisitorCity"
 import * as styles from "./Contact.module.css"
 
 export default function Contact() {
-  const Skyline = siteConfig.city.skyline
+  const city = useVisitorCity()
+  const Skyline =
+    city === "toronto"
+      ? TorontoSkyline
+      : city === "new-york"
+        ? NYCSkyline
+        : SFSkyline
 
   return (
     <div id="contact" className={styles.container}>
@@ -24,7 +34,7 @@ export default function Contact() {
 
           <div className={`${styles.body} m`}>
             <Header
-              title={`location: ${siteConfig.city.location}`}
+              title={`location: ${getCityLocation(city)}`}
               color={COLOR.WHITE}
               font={FONT.AVENIR_MED}
             />
