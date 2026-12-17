@@ -1,9 +1,15 @@
 .container {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  min-height: 100vh;
   background-color: var(--smit-peach);
   overflow: hidden;
+}
+
+.container > svg {
+  flex: 0 0 auto;
+  width: 100%;
+  height: auto;
 }
 
 .heli {
