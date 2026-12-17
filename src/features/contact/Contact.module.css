@@ -25,7 +25,12 @@
 }
 
 .bottom {
-  display: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;
+  background-color: #a83127;
+  padding: 0.5rem;
 }
 
 .nav {
