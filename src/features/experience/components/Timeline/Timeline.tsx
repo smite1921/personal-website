@@ -1,5 +1,6 @@
 import React from "react"
 import { Header, COLOR, FONT } from "@/components/ui"
+import { useResizeDetector } from "react-resize-detector"
 import * as styles from "./Timeline.module.css"
 
 interface TimelineProps {
@@ -10,6 +11,36 @@ interface TimelineProps {
   hover: (index: number) => void
 }
 
+interface TimelineDate {
+  year: number
+  month: number
+}
+
+interface TimelineExperience {
+  index: number
+  start: TimelineDate
+  end?: TimelineDate
+}
+
+// Keep dates here; bar positions and the year labels are calculated from them.
+const experiences: TimelineExperience[] = [
+  { index: 0, start: { year: 2017, month: 9 }, end: { year: 2023, month: 6 } },
+  { index: 1, start: { year: 2018, month: 9 }, end: { year: 2018, month: 12 } },
+  { index: 2, start: { year: 2019, month: 5 }, end: { year: 2019, month: 12 } },
+  { index: 3, start: { year: 2022, month: 5 }, end: { year: 2023, month: 4 } },
+  { index: 4, start: { year: 2023, month: 6 }, end: { year: 2025, month: 9 } },
+  { index: 5, start: { year: 2025, month: 9 } },
+]
+
+function getYearSlot(
+  date: TimelineDate,
+  startYear: number,
+  slotsPerYear: number,
+) {
+  const slotInYear = Math.floor(((date.month - 1) / 12) * slotsPerYear)
+  return (date.year - startYear) * slotsPerYear + slotInYear
+}
+
 export default function Timeline({
   activeIndex,
   hoverIndex,
@@ -17,55 +48,27 @@ export default function Timeline({
   setActive,
   hover,
 }: TimelineProps) {
-  const array = Array.from(Array(264).keys())
-  const grid = array.map(index => {
-    // top right corner
-    if (index === 21) {
-      return <div key={index} style={{ border: "0.25px solid #efedec" }}></div>
-      // top row minus top right corner
-    } else if (
-      [
-        0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20,
-      ].includes(index)
-    ) {
-      return (
-        <div
-          key={index}
-          style={{
-            borderLeft: "0.25px solid #efedec",
-            borderTop: "0.25px solid #efedec",
-            borderBottom: "0.25px solid #efedec",
-          }}
-        ></div>
-      )
-      // right edge
-    } else if (
-      [42, 64, 82, 104, 123, 145, 165, 187, 208, 230, 240, 262].includes(index)
-    ) {
-      return (
-        <div
-          key={index}
-          style={{
-            borderBottom: "0.25px solid  #efedec",
-            borderLeft: "0.25px solid  #efedec",
-            borderRight: "0.25px solid  #efedec",
-          }}
-        ></div>
-      )
-    }
-    // remaining boxes
-    return (
-      <div
-        key={index}
-        style={{
-          borderLeft: "0.25px solid #efedec",
-          borderBottom: "0.25px solid #efedec",
-        }}
-      ></div>
-    )
-  })
-
+  const { width = 0, ref } = useResizeDetector()
+  const currentDate = new Date()
+  const startYear = Math.min(...experiences.map(({ start }) => start.year))
+  const endYear = Math.max(
+    currentDate.getFullYear() + 1,
+    ...experiences.map(({ end }) => end?.year ?? currentDate.getFullYear()),
+  )
+  const years = Array.from(
+    { length: endYear - startYear + 1 },
+    (_, index) => startYear + index,
+  )
+  const slotsPerYear = Math.max(2, Math.floor(width / years.length / 28))
+  const columnCount = years.length * slotsPerYear
+  const rowCount = experiences.length * 2 + 1
+  const cellCount = columnCount * rowCount
+  const displayExperiences = [...experiences].sort(
+    (first, second) =>
+      second.start.year * 12 +
+      second.start.month -
+      (first.start.year * 12 + first.start.month),
+  )
   const colors = [
     "#b8b8b6",
     "#b8b8b6",
@@ -75,97 +78,82 @@ export default function Timeline({
     "#b8b8b6",
   ]
 
-  // Update colors based on hoverIndex and activeIndex
-  if (hoverIndex !== -1) {
-    colors[hoverIndex] = "#efedec"
-  }
-
-  if (activeIndex !== -1) {
-    colors[activeIndex] = "#ecc20f"
-  }
-
-  const startYear = 2017
-  const endYear = 2027
-  const years = Array.from(
-    { length: endYear - startYear + 1 },
-    (_, index) => startYear + index,
-  )
+  if (hoverIndex !== -1) colors[hoverIndex] = "#efedec"
+  if (activeIndex !== -1) colors[activeIndex] = "#ecc20f"
 
   return (
-    <div style={{ height: "100%" }}>
-      <div className={styles.timeline}>
-        {grid}
-
+    <div className={styles.timelineWrapper} ref={ref}>
+      <div
+        className={styles.timeline}
+        style={{
+          aspectRatio: `${columnCount} / ${rowCount}`,
+          gridTemplateColumns: `repeat(${columnCount}, minmax(0, 1fr))`,
+          gridTemplateRows: `repeat(${rowCount}, minmax(0, 1fr))`,
+        }}
+      >
         <div
+          className={styles.gridLines}
           style={{
-            backgroundColor: `${colors[5]}`,
-            transition: "background-color 0.2s",
+            gridTemplateColumns: `repeat(${columnCount}, minmax(0, 1fr))`,
+            gridTemplateRows: `repeat(${rowCount}, minmax(0, 1fr))`,
           }}
-          className={styles.doordash}
-          onClick={() => setActive(5)}
-          onMouseOver={() => hover(5)}
-          onMouseLeave={() => setHover(-1)}
-        />
+          aria-hidden="true"
+        >
+          {Array.from({ length: cellCount }, (_, index) => {
+            const row = Math.floor(index / columnCount)
+            const column = index % columnCount
 
-        <div
-          style={{
-            backgroundColor: `${colors[4]}`,
-            transition: "background-color 0.2s",
-          }}
-          className={styles.shopifyFt}
-          onClick={() => setActive(4)}
-          onMouseOver={() => hover(4)}
-          onMouseLeave={() => setHover(-1)}
-        />
+            return (
+              <div
+                key={index}
+                className={styles.gridCell}
+                style={{
+                  borderTop: row === 0 ? "0.25px solid #efedec" : "none",
+                  borderRight:
+                    column === columnCount - 1
+                      ? "0.25px solid #efedec"
+                      : "none",
+                }}
+              />
+            )
+          })}
+        </div>
 
-        <div
-          style={{
-            backgroundColor: `${colors[3]}`,
-            transition: "background-color 0.2s",
-          }}
-          className={styles.shopifyIntern}
-          onClick={() => setActive(3)}
-          onMouseOver={() => hover(3)}
-          onMouseLeave={() => setHover(-1)}
-        />
+        {displayExperiences.map(({ index, start, end }, position) => {
+          const startColumn = getYearSlot(start, startYear, slotsPerYear) + 1
+          const endDate = end ?? {
+            year: currentDate.getFullYear(),
+            month: currentDate.getMonth() + 1,
+          }
+          const endColumn = getYearSlot(endDate, startYear, slotsPerYear) + 2
 
-        <div
-          style={{
-            backgroundColor: `${colors[2]}`,
-            transition: "background-color 0.2s",
-          }}
-          className={styles.gmInfo}
-          onClick={() => setActive(2)}
-          onMouseOver={() => hover(2)}
-          onMouseLeave={() => setHover(-1)}
-        />
-
-        <div
-          style={{
-            backgroundColor: `${colors[1]}`,
-            transition: "background-color 0.2s",
-          }}
-          className={styles.gmIt}
-          onClick={() => setActive(1)}
-          onMouseOver={() => hover(1)}
-          onMouseLeave={() => setHover(-1)}
-        />
-
-        <div
-          style={{
-            backgroundColor: `${colors[0]}`,
-            transition: "background-color 0.2s",
-          }}
-          className={styles.school}
-          onClick={() => setActive(0)}
-          onMouseOver={() => hover(0)}
-          onMouseLeave={() => setHover(-1)}
-        />
+          return (
+            <button
+              key={index}
+              type="button"
+              className={styles.experienceBar}
+              style={{
+                backgroundColor: colors[index],
+                gridColumn: `${startColumn} / ${endColumn}`,
+                gridRow: position * 2 + 2,
+              }}
+              onClick={() => setActive(index)}
+              onMouseOver={() => hover(index)}
+              onMouseLeave={() => setHover(-1)}
+              aria-label={`Select experience ${index + 1}`}
+            />
+          )
+        })}
       </div>
 
-      <div className={styles.dates}>
+      <div
+        className={styles.dates}
+        style={{
+          gridTemplateColumns: `repeat(${years.length}, minmax(0, 1fr))`,
+        }}
+      >
         {years.map(year => (
-          <div key={year} style={{ flexGrow: "1" }}>
+          <div key={year}>
             <Header
               title={year.toString()}
               color={COLOR.WHITE}

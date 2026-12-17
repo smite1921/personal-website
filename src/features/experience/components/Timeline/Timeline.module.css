@@ -1,73 +1,38 @@
-.timeline {
-  display: grid;
-  grid-template-rows: repeat(13, 1fr);
-  grid-template-columns: repeat(22, 1fr);
+.timeline-wrapper {
   width: 100%;
-  height: 100%;
 }
 
-.doordash {
-  grid-row-start: 2;
-  grid-row-end: 3;
-  grid-column-start: 19;
-  grid-column-end: 20;
-  border-left: 0.25px solid #efedec;
-  border-bottom: 0.25px solid #efedec;
-  cursor: pointer;
+.timeline {
+  position: relative;
+  display: grid;
+  width: 100%;
 }
 
-.shopify-ft {
-  grid-row-start: 4;
-  grid-row-end: 5;
-  grid-column-start: 15;
-  grid-column-end: 19;
-  border-left: 0.25px solid #efedec;
-  border-bottom: 0.25px solid #efedec;
-  cursor: pointer;
+.grid-lines {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  pointer-events: none;
 }
 
-.shopify-intern {
-  grid-row-start: 6;
-  grid-row-end: 7;
-  grid-column-start: 12;
-  grid-column-end: 15;
-  border-left: 0.25px solid #efedec;
+.grid-cell {
   border-bottom: 0.25px solid #efedec;
-  cursor: pointer;
+  border-left: 0.25px solid #efedec;
 }
 
-.gm-info {
-  grid-row-start: 8;
-  grid-row-end: 9;
-  grid-column-start: 6;
-  grid-column-end: 8;
-  border-left: 0.25px solid #efedec;
+.experience-bar {
+  z-index: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
   border-bottom: 0.25px solid #efedec;
-  cursor: pointer;
-}
-
-.gm-it {
-  grid-row-start: 10;
-  grid-row-end: 11;
-  grid-column-start: 5;
-  grid-column-end: 6;
   border-left: 0.25px solid #efedec;
-  border-bottom: 0.25px solid #efedec;
   cursor: pointer;
-}
-
-.school {
-  grid-column-start: 3;
-  grid-column-end: 15;
-  grid-row-start: 12;
-  grid-row-end: 13;
-  border-left: 0.25px solid #efedec;
-  border-bottom: 0.25px solid #efedec;
-  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
 .dates {
+  display: grid;
   width: 100%;
   text-align: center;
-  display: flex;
 }
