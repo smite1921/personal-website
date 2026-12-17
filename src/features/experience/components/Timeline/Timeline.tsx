@@ -59,9 +59,10 @@ export default function Timeline({
     { length: endYear - startYear + 1 },
     (_, index) => startYear + index,
   )
-  const slotsPerYear = Math.max(2, Math.floor(width / years.length / 28))
+  const gridScale = Math.max(1, Math.floor(width / years.length / 20 / 2))
+  const slotsPerYear = gridScale * 2
   const columnCount = years.length * slotsPerYear
-  const rowCount = experiences.length * 2 + 1
+  const rowCount = (experiences.length * 2 + 1) * gridScale
   const cellCount = columnCount * rowCount
   const displayExperiences = [...experiences].sort(
     (first, second) =>
@@ -135,7 +136,7 @@ export default function Timeline({
               style={{
                 backgroundColor: colors[index],
                 gridColumn: `${startColumn} / ${endColumn}`,
-                gridRow: position * 2 + 2,
+                gridRow: `${(position * 2 + 1) * gridScale + 1} / span ${gridScale}`,
               }}
               onClick={() => setActive(index)}
               onMouseOver={() => hover(index)}
