@@ -10,6 +10,18 @@
   margin: 0.3rem 0;
 }
 
+.arrow {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-left: 0.25em;
+  vertical-align: -0.12em;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
 .block {
   position: absolute;
   overflow: hidden;

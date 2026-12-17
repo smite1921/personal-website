@@ -172,7 +172,7 @@ export default function Welcome() {
 
       <div className="m">
         <div className={styles.actions}>
-          <Button text="resume" link="/resume.pdf" />
+          <Button text="resume" link="/resume.pdf" arrow />
           <span className={styles.actionsDivider} aria-hidden="true" />
           <a
             className={styles.socialButton}
