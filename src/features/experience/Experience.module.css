@@ -99,10 +99,6 @@
   margin: 2rem;
 }
 
-.experience-box-timeline-mobile {
-  display: none;
-}
-
 .experience-box-history {
   flex-grow: 1;
   padding: 1rem;
@@ -160,11 +156,6 @@
   }
   .experience-box-timeline {
     display: none;
-  }
-
-  .experience-box-timeline-mobile {
-    display: block;
-    margin: 1rem 0;
   }
 
   .experience-box-info {

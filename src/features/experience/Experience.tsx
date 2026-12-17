@@ -404,17 +404,6 @@ export default function Experience() {
               />
             </div>
 
-            <div className={styles.experienceBoxTimelineMobile}>
-              <Timeline
-                activeIndex={activeIndex}
-                hoverIndex={hoverIndex}
-                setHover={setHoverIndex}
-                setActive={setActiveIndex}
-                hover={hover}
-                compact
-              />
-            </div>
-
             <ul style={{ paddingInlineStart: "2rem" }} className="xs">
               <li
                 onClick={() => setActiveIndex(0)}

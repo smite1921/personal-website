@@ -8,22 +8,6 @@
   width: 100%;
 }
 
-.compact {
-  border-top: 0.25px solid #efedec;
-  border-bottom: 0.25px solid #efedec;
-}
-
-.year-lines {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  pointer-events: none;
-}
-
-.year-line {
-  border-left: 0.25px solid #efedec;
-}
-
 .grid-lines {
   position: absolute;
   inset: 0;
@@ -45,6 +29,10 @@
   border-left: 0.25px solid #efedec;
   cursor: pointer;
   transition: background-color 0.2s;
+}
+
+.experience-bar:focus:not(:focus-visible) {
+  outline: none;
 }
 
 .dates {
