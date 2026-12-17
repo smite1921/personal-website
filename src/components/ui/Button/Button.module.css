@@ -12,14 +12,15 @@
 
 .arrow {
   display: inline-block;
-  width: 0.75em;
-  height: 0.75em;
-  margin-left: 0.25em;
+  width: 0.6em;
+  height: 0.6em;
+  margin-left: 0.35em;
   vertical-align: -0.05em;
   stroke: currentColor;
-  stroke-width: 2.4;
+  stroke-width: 4.5;
   stroke-linecap: square;
   stroke-linejoin: miter;
+  transition: stroke 275ms ease;
 }
 
 .block {
@@ -47,4 +48,8 @@
 
 .button:hover .block {
   transform: translate(0);
+}
+
+.button:hover > .arrow {
+  stroke: var(--smit-white);
 }
