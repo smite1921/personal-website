@@ -7616,7 +7616,7 @@ export default function NYCSkyline() {
           fontWeight="100"
         >
           {" "}
-          location: new york, new york{" "}
+          location: new york city{" "}
         </text>
         <text
           className={styles.text}
