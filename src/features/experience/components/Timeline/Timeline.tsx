@@ -9,6 +9,7 @@ interface TimelineProps {
   setHover: (index: number) => void
   setActive: (index: number) => void
   hover: (index: number) => void
+  compact?: boolean
 }
 
 interface TimelineDate {
@@ -47,6 +48,7 @@ export default function Timeline({
   setHover,
   setActive,
   hover,
+  compact = false,
 }: TimelineProps) {
   const { width = 0, ref } = useResizeDetector()
   const currentDate = new Date()
@@ -85,40 +87,61 @@ export default function Timeline({
   return (
     <div className={styles.timelineWrapper} ref={ref}>
       <div
-        className={styles.timeline}
+        className={`${styles.timeline} ${compact ? styles.compact : ""}`}
         style={{
           aspectRatio: `${columnCount} / ${rowCount}`,
           gridTemplateColumns: `repeat(${columnCount}, minmax(0, 1fr))`,
           gridTemplateRows: `repeat(${rowCount}, minmax(0, 1fr))`,
         }}
       >
-        <div
-          className={styles.gridLines}
-          style={{
-            gridTemplateColumns: `repeat(${columnCount}, minmax(0, 1fr))`,
-            gridTemplateRows: `repeat(${rowCount}, minmax(0, 1fr))`,
-          }}
-          aria-hidden="true"
-        >
-          {Array.from({ length: cellCount }, (_, index) => {
-            const row = Math.floor(index / columnCount)
-            const column = index % columnCount
-
-            return (
+        {compact ? (
+          <div
+            className={styles.yearLines}
+            style={{ gridTemplateColumns: `repeat(${years.length}, 1fr)` }}
+            aria-hidden="true"
+          >
+            {years.map((year, index) => (
               <div
-                key={index}
-                className={styles.gridCell}
+                key={year}
+                className={styles.yearLine}
                 style={{
-                  borderTop: row === 0 ? "0.25px solid #efedec" : "none",
                   borderRight:
-                    column === columnCount - 1
+                    index === years.length - 1
                       ? "0.25px solid #efedec"
                       : "none",
                 }}
               />
-            )
-          })}
-        </div>
+            ))}
+          </div>
+        ) : (
+          <div
+            className={styles.gridLines}
+            style={{
+              gridTemplateColumns: `repeat(${columnCount}, minmax(0, 1fr))`,
+              gridTemplateRows: `repeat(${rowCount}, minmax(0, 1fr))`,
+            }}
+            aria-hidden="true"
+          >
+            {Array.from({ length: cellCount }, (_, index) => {
+              const row = Math.floor(index / columnCount)
+              const column = index % columnCount
+
+              return (
+                <div
+                  key={index}
+                  className={styles.gridCell}
+                  style={{
+                    borderTop: row === 0 ? "0.25px solid #efedec" : "none",
+                    borderRight:
+                      column === columnCount - 1
+                        ? "0.25px solid #efedec"
+                        : "none",
+                  }}
+                />
+              )
+            })}
+          </div>
+        )}
 
         {displayExperiences.map(({ index, start, end }, position) => {
           const startColumn = getYearSlot(start, startYear, slotsPerYear) + 1
@@ -153,15 +176,22 @@ export default function Timeline({
           gridTemplateColumns: `repeat(${years.length}, minmax(0, 1fr))`,
         }}
       >
-        {years.map(year => (
-          <div key={year}>
-            <Header
-              title={year.toString()}
-              color={COLOR.WHITE}
-              font={FONT.MONO}
-            />
-          </div>
-        ))}
+        {years.map((year, index) => {
+          const showLabel =
+            !compact || index % 2 === 0 || index === years.length - 1
+
+          return (
+            <div key={year} aria-label={year.toString()}>
+              {showLabel && (
+                <Header
+                  title={year.toString()}
+                  color={COLOR.WHITE}
+                  font={FONT.MONO}
+                />
+              )}
+            </div>
+          )
+        })}
       </div>
     </div>
   )
