@@ -12,12 +12,12 @@
 
 .arrow {
   display: inline-block;
-  width: 1.1em;
-  height: 1.1em;
+  width: 0.75em;
+  height: 0.75em;
   margin-left: 0.25em;
-  vertical-align: -0.12em;
+  vertical-align: -0.05em;
   stroke: currentColor;
-  stroke-width: 2;
+  stroke-width: 2.4;
   stroke-linecap: square;
   stroke-linejoin: miter;
 }
