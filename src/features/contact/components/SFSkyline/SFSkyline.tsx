@@ -993,7 +993,7 @@ function Shrubs({
 }
 
 export default function SFSkyline() {
-  // Uniform scaling aligns the waterfront to the bottom of the shared skyline viewBox.
+  // Uniform scaling aligns the skyline artwork to the bottom of the shared viewBox.
   const scale = 1599 / 1618
   return (
     <svg
@@ -1010,7 +1010,7 @@ export default function SFSkyline() {
         Telegraph Hill.
       </desc>
       <Paints />
-      <g transform={`translate(0 ${723 - 817 * scale}) scale(${scale})`}>
+      <g transform={`translate(0 ${723 - 805 * scale}) scale(${scale})`}>
         <CloudsAndHaze />
         <GoldenGateBridge />
         <Downtown />
