@@ -3,7 +3,7 @@
 }
 
 .textbox {
-  --comment-font-min: 0.5rem;
+  --comment-font-min: 0.75rem;
   --comment-font-fluid: 2vw;
   --comment-font-max: 1.1rem;
 
