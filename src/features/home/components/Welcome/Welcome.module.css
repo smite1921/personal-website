@@ -5,7 +5,7 @@
 .textbox {
   --comment-font-min: 0.5rem;
   --comment-font-fluid: 2vw;
-  --comment-font-max: 1rem;
+  --comment-font-max: 1.1rem;
 
   overflow: hidden;
   padding: 1rem;
