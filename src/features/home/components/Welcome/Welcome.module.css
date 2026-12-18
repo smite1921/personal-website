@@ -3,6 +3,10 @@
 }
 
 .textbox {
+  --comment-font-min: 0.5rem;
+  --comment-font-fluid: 2vw;
+  --comment-font-max: 1rem;
+
   overflow: hidden;
   padding: 1rem;
   margin: 0.5rem 0;
@@ -11,6 +15,11 @@
   max-width: 650px;
   word-wrap: break-word;
   display: inline-block;
+  font-size: clamp(
+    var(--comment-font-min),
+    var(--comment-font-fluid),
+    var(--comment-font-max)
+  );
 }
 
 .comment-line {
