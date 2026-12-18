@@ -3,9 +3,9 @@
 }
 
 .textbox {
-  --comment-font-min: 0.625rem;
+  --comment-font-min: 0.5rem;
   --comment-font-fluid: 2vw;
-  --comment-font-max: 1.25rem;
+  --comment-font-max: 1rem;
 
   overflow: hidden;
   padding: 1rem;
