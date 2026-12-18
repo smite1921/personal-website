@@ -74,7 +74,7 @@ export default function Welcome() {
         />
       </div>
 
-      <div className={`${styles.textbox} xs`}>
+      <div className={styles.textbox}>
         <Header title="/**" color={COLOR.GREEN} font={FONT.MONO} />
         <div className={styles.commentLine}>
           <Header
