@@ -13,6 +13,91 @@
   display: inline-block;
 }
 
+.comment-line {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+}
+
+.comment-line > div:first-child {
+  flex: 0 0 auto;
+}
+
+.comment-line > div:last-child {
+  min-width: 0;
+  flex: 1;
+}
+
+.comment-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.comment-link:hover {
+  color: var(--smit-white);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.actions-divider {
+  width: 1px;
+  height: 2.75rem;
+  background-color: var(--smit-white);
+}
+
+.social-button {
+  box-sizing: border-box;
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid var(--smit-white);
+  border-radius: 50%;
+  color: var(--smit-white);
+  text-decoration: none;
+}
+
+.social-button svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.social-button svg rect,
+.social-button svg path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.social-button[aria-label="GitHub"] svg path {
+  fill: var(--smit-white);
+  stroke: none;
+}
+
+.linkedin-icon {
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.social-button:hover {
+  border-color: var(--smit-green);
+  color: var(--smit-green);
+}
+
+@media only screen and (max-width: 1300px) {
+  .actions-divider,
+  .social-button {
+    display: none;
+  }
+}
+
 @media only screen and (max-width: 1000px) {
   .textbox {
     max-width: clamp(17.1875rem, 0.3125rem + 54vw, 34.0625rem);

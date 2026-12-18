@@ -6,7 +6,7 @@ export const DEFAULT_CITY: CityKey = "new-york"
 const cityLocations: Record<CityKey, string> = {
   "san-francisco": "san francisco, california",
   toronto: "toronto, canada",
-  "new-york": "new york, new york",
+  "new-york": "new york city",
 }
 
 export function selectCity(
