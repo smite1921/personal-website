@@ -10,19 +10,6 @@
   margin: 0.3rem 0;
 }
 
-.arrow {
-  display: inline-block;
-  width: 0.6em;
-  height: 0.6em;
-  margin-left: 0.35em;
-  vertical-align: -0.05em;
-  stroke: currentColor;
-  stroke-width: 4;
-  stroke-linecap: square;
-  stroke-linejoin: miter;
-  transition: stroke 275ms ease;
-}
-
 .block {
   position: absolute;
   overflow: hidden;
@@ -48,14 +35,4 @@
 
 .button:hover .block {
   transform: translate(0);
-}
-
-.button:hover > .arrow {
-  stroke: var(--smit-white);
-}
-
-@media only screen and (max-width: 1300px) {
-  .arrow {
-    display: none;
-  }
 }
