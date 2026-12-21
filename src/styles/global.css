@@ -23,6 +23,13 @@ svg {
   vertical-align: middle;
 }
 
+@media only screen and (max-width: 1300px) {
+  .animate__animated {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
+
 html,
 body {
   margin: 0;
