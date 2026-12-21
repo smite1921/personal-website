@@ -198,6 +198,7 @@ export default function Welcome() {
               <path d="m2.5 3 13.5 11L29.5 3" />
             </svg>
           </a>
+          <span className={styles.actionsDivider} aria-hidden="true" />
           <a
             className={styles.socialButton}
             href="https://www.instagram.com/smit._.p/"
