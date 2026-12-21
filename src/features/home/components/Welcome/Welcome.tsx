@@ -1,6 +1,6 @@
 import React from "react"
 import { Header, Button, COLOR, FONT } from "@/components/ui"
-import { GithubLogo } from "@/components/icons"
+import { GithubLogo, InstagramLogo } from "@/components/icons"
 import { getCityLocation } from "@/config/location"
 import { useVisitorCity } from "@/config/useVisitorCity"
 import * as styles from "./Welcome.module.css"
@@ -176,17 +176,17 @@ export default function Welcome() {
           <span className={styles.actionsDivider} aria-hidden="true" />
           <a
             className={styles.socialButton}
-            href="https://github.com/smite1921"
-            aria-label="GitHub"
-          >
-            <GithubLogo />
-          </a>
-          <a
-            className={styles.socialButton}
             href="https://www.linkedin.com/in/smit-patel-uoft/"
             aria-label="LinkedIn"
           >
             <span className={styles.linkedinIcon}>in</span>
+          </a>
+          <a
+            className={styles.socialButton}
+            href="https://github.com/smite1921"
+            aria-label="GitHub"
+          >
+            <GithubLogo />
           </a>
           <a
             className={styles.socialButton}
@@ -197,6 +197,20 @@ export default function Welcome() {
               <rect x="1.5" y="1.5" width="29" height="21" />
               <path d="m2.5 3 13.5 11L29.5 3" />
             </svg>
+          </a>
+          <a
+            className={styles.socialButton}
+            href="https://www.instagram.com/smit._.p/"
+            aria-label="Instagram"
+          >
+            <InstagramLogo />
+          </a>
+          <a
+            className={styles.socialButton}
+            href="https://vsco.co/smittp/gallery"
+            aria-label="VSCO"
+          >
+            <span className={styles.vscoIcon}>VSCO</span>
           </a>
         </div>
       </div>
