@@ -41,6 +41,11 @@
 }
 
 @media only screen and (max-width: 1300px) {
+  :global(.animate__fadeInLeft) {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+
   .home {
     display: flex;
     flex-grow: 1;
