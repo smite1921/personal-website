@@ -48,5 +48,31 @@
   },
   "bugs": {
     "url": "https://github.com/gatsbyjs/gatsby/issues"
+  },
+  "overrides": {
+    "@ardatan/relay-compiler": {
+      "immutable": "^3.8.4"
+    },
+    "@graphql-codegen/plugin-helpers": {
+      "lodash": "^4.18.0"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    },
+    "css-minimizer-webpack-plugin": {
+      "serialize-javascript": "^7.0.5"
+    },
+    "external-editor": {
+      "tmp": "^0.2.6"
+    },
+    "gatsby": {
+      "cookie": "^0.7.2",
+      "path-to-regexp": "^0.1.13",
+      "query-string": "^9.5.1",
+      "uuid": "^11.1.1",
+      "webpack": "^5.104.1",
+      "webpack-dev-middleware": "^7.4.6"
+    },
+    "sharp@^0.32.6": "^0.35.5"
   }
 }
