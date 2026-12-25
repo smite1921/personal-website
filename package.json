@@ -14,12 +14,14 @@
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1",
     "deploy": "gatsby build && gh-pages -d public -b main",
     "lint": "eslint \"src/**/*.{js,jsx,ts,tsx}\"",
-    "lint:fix": "eslint \"src/**/*.{js,jsx,ts,tsx}\" --fix"
+    "lint:fix": "eslint \"src/**/*.{js,jsx,ts,tsx}\" --fix",
+    "postinstall": "patch-package --error-on-fail"
   },
   "dependencies": {
     "animate.css": "^4.1.1",
     "gatsby": "^5.15.0",
     "gatsby-plugin-manifest": "^5.15.0",
+    "patch-package": "8.0.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-intersection-observer": "^10.0.0",
@@ -53,25 +55,56 @@
     "@ardatan/relay-compiler": {
       "immutable": "^3.8.4"
     },
+    "@gatsbyjs/parcel-namer-relative-to-cwd": {
+      "@parcel/namer-default": "2.16.4",
+      "@parcel/plugin": "2.16.4"
+    },
     "@graphql-codegen/plugin-helpers": {
       "lodash": "^4.18.0"
     },
+    "@graphql-tools/utils@<12.0.1": "^12.0.1",
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.8"
     },
     "css-minimizer-webpack-plugin": {
       "serialize-javascript": "^7.0.5"
     },
+    "css-select": "^7.0.0",
     "external-editor": {
       "tmp": "^0.2.6"
     },
     "gatsby": {
+      "@graphql-tools/code-file-loader": "8.1.43",
+      "@graphql-tools/load": "8.1.21",
+      "@parcel/cache": "2.16.4",
+      "@parcel/core": "2.16.4",
       "cookie": "^0.7.2",
+      "node-html-parser": "^9.0.23",
       "path-to-regexp": "^0.1.13",
       "query-string": "^9.5.1",
       "uuid": "^11.1.1",
       "webpack": "^5.104.1",
       "webpack-dev-middleware": "^7.4.6"
+    },
+    "gatsby-core-utils": {
+      "file-type": "^21.3.1"
+    },
+    "gatsby-parcel-config": {
+      "@parcel/bundler-default": "2.16.4",
+      "@parcel/compressor-raw": "2.16.4",
+      "@parcel/namer-default": "2.16.4",
+      "@parcel/optimizer-terser": "2.16.4",
+      "@parcel/packager-js": "2.16.4",
+      "@parcel/packager-raw": "2.16.4",
+      "@parcel/reporter-dev-server": "2.16.4",
+      "@parcel/resolver-default": "2.16.4",
+      "@parcel/runtime-js": "2.16.4",
+      "@parcel/transformer-js": "2.16.4",
+      "@parcel/transformer-json": "2.16.4"
+    },
+    "lmdb@2.5.3": "2.8.5",
+    "renderkid": {
+      "htmlparser2": "^12.0.0"
     },
     "sharp@^0.32.6": "^0.35.5"
   }
